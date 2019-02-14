@@ -1,1 +1,37 @@
-...
+# Good Repo Examples
+### 1. [TypeScript](https://github.com/Microsoft/TypeScript/), a language that compiles to JS
+
+Seems to be a good example for a GitHub repo, because,
+
+1. Unlike some other open source projects' repos, authors use this repo actively (check out some of the latest PRs and issues),
+2. Again unlike some other repos, they used the Wiki feature extensively for documentation and tutorials.
+3. They are using some of the less popular features like the "Projects".
+
+Overall, this is an exemplary GitHub repo, considering the fact that some open source projects use GitHub just as a mirror (and ignoring all issues, PRs etc without a proper explanation in the readme).
+
+### 2. [Filament](https://github.com/google/filament), a real-time rendering engine
+
+Another good example because:
+
+1. Comment feature for the pull requests is used productively both to help the new contributors match their code style with that of the repos and to discuss important (design etc) decisions related to the code and the project itself.
+2. Readme file is very detailed, seems to be a great resource many things (such as installation, usage, contributing etc) 
+3. Looks like a fun project to work on
+
+# GitHub
+## GitHub Features
+### 1. Commenting on a PR
+It is possible to leave comments on a PR (or on some lines from the code changes). This looks like a great feature for use cases such as helping each other with problems that we face about the code, discussing a matter related to the feature being implemented or pointing out the problems in the code.
+
+### 2. Suggested Changes
+This is a rather new feature that allows you to suggest a change to some lines from the code in the PR. This used to be done using the comment feature (where you would have to use Markdown explicitly for coloring). The most important benefit of this feature is that you can apply the suggested change with a single click.
+  
+## External Resources
+1. https://www.udacity.com/course/how-to-use-git-and-github--ud775
+
+# Git Features
+## 1. Cherry-pick
+This feature allows you to apply any commit (just by giving its hash). Seems to be a good feature to create a clean branch from scratch when you mess up a branch (while merging, rebasing etc)
+
+## External Resources
+1. https://www.udacity.com/course/how-to-use-git-and-github--ud775
+2. https://education.github.com/git-cheat-sheet-education.pdf
