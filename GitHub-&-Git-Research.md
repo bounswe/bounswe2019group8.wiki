@@ -19,19 +19,19 @@ Another good example because:
 
 # GitHub
 ## GitHub Features
-### 1. Commenting on a PR
+### 1. [Commenting on a PR](https://help.github.com/articles/commenting-on-a-pull-request/)
 It is possible to leave comments on a PR (or on some lines from the code changes). This looks like a great feature for use cases such as helping each other with problems that we face about the code, discussing a matter related to the feature being implemented or pointing out the problems in the code.
 
-### 2. Suggested Changes
+### 2. [Suggested Changes](https://help.github.com/articles/incorporating-feedback-in-your-pull-request/#applying-a-suggested-change)
 This is a rather new feature that allows you to suggest a change to some lines from the code in the PR. This used to be done using the comment feature (where you would have to use Markdown explicitly for coloring). The most important benefit of this feature is that you can apply the suggested change with a single click.
   
 ## External Resources
 1. https://www.udacity.com/course/how-to-use-git-and-github--ud775
 
 # Git Features
-## 1. Cherry-pick
+## 1. [Cherry-pick](https://git-scm.com/docs/git-cherry-pick)
 This feature allows you to apply any commit (just by giving its hash). Seems to be a good feature to create a clean branch from scratch when you mess up a branch (while merging, rebasing etc)
 
 ## External Resources
-1. https://www.udacity.com/course/how-to-use-git-and-github--ud775
+1. https://www.udacity.com/course/how-to-use-git-and-github--ud775 (Great resource if you are just beginning to learn how to use Git)
 2. https://education.github.com/git-cheat-sheet-education.pdf
