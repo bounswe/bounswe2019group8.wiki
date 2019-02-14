@@ -14,7 +14,7 @@ CMPE Student Lounge
 
 ## Results
 1. Decided on a weekly meeting day.
-2. Planned about the GitHub & git research task. (#2)
+2. Planned about the GitHub & git research task. ([#2](https://github.com/bounswe/bounswe2019group8/issues/2))
 3. Updated the "readme" file and created the communication plan document. 
 4. Added new issue labels and customized some of the existing ones.
 5. Created our very first issue.
