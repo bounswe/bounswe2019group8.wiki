@@ -32,6 +32,11 @@ It is possible to leave comments on a PR (or on some lines from the code changes
 
 ### 2. [Suggested Changes](https://help.github.com/articles/incorporating-feedback-in-your-pull-request/#applying-a-suggested-change)
 This is a rather new feature that allows you to suggest a change to some lines from the code in the PR. This used to be done using the comment feature (where you would have to use Markdown explicitly for coloring). The most important benefit of this feature is that you can apply the suggested change with a single click.
+
+### 3. [Project](https://help.github.com/articles/tracking-the-progress-of-your-work-with-project-boards/)
+Project boards on GitHub help you organize and prioritize your work. You can create project boards for specific feature work, comprehensive roadmaps, or even release checklists. With project boards, you have the flexibility to create customized workflows that suit your needs.
+
+
   
 ## External Resources
 1. https://www.udacity.com/course/how-to-use-git-and-github--ud775
