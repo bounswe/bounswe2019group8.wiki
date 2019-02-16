@@ -20,9 +20,9 @@ Another good example because:
 ### 3.[Spark](https://github.com/apache/spark), a fast and general cluster computing system for Big Data
 A good example for a GitHub repo, because,
 
-1.It's an example of a well documented open source project and  its readme file has all information and instruction about project.
-2.Spark provides high-level APIs in Scala, Java, Python, and R, and an optimized engine that supports general computation graphs for data analysis.
-3.If you are interested in machine learning, you should check.
+1. It's an example of a well documented open source project and  its readme file has all information and instruction about project.
+2. Spark provides high-level APIs in Scala, Java, Python, and R, and an optimized engine that supports general computation graphs for data analysis.
+3. If you are interested in machine learning,  you should check.
 
 
 # GitHub
