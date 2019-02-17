@@ -47,8 +47,8 @@ Replace github.com with github.githistory.xyz in any file url, it's easy to use
 3. They've used Releases feature unlike many other repos. Each release has the code and the explanation of updates which is very useful to see development of the code over time. 
 4. They don't have a Wiki page but for issues they have labels called "wait for feedback" and "help wanted" which are very handy.
 
-### 7. [Create React App](https://github.com/facebook/create-react-app), 
-An useful tool to set up a modern web app by running one command.
+### 7. [Create React App](https://github.com/facebook/create-react-app), Set up a modern web app by running one command 
+An useful React tool to set up a modern web app.
 Besides being a helpful framework and easy to use, it is also an exemplary repo, since;
 
 1. Both the product itself and the repo is actively used and contributed. It has a large number 
