@@ -31,6 +31,14 @@ A good example for a GitHub repo, because,
 3. The readme page covers many aspects of the program. It contains graphs, demos, visuals and videos.
 4. Therefore GuiLite can be considered a well organized, fun repo.
 
+### 5. [Git History](https://github.com/pomber/git-history), quickly browse the history of any GitHub file
+
+1. It's a useful tool to browse the history of a GitHub file, especially for our project
+2. There's also a command line version of Git History that works with any local git repo
+3. You can add an "Open in Git History" button to GitHub with the Chrome and Firefox extensions.
+4. Even though it doesn't have wiki page, has a nice readme file.
+
+Replace github.com with github.githistory.xyz in any file url, it's easy to use
 
 # GitHub
 ## GitHub Features
