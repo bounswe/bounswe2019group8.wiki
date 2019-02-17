@@ -59,7 +59,7 @@ This is a rather new feature that allows you to suggest a change to some lines f
 ### 3. [Project](https://help.github.com/articles/tracking-the-progress-of-your-work-with-project-boards/)
 Project boards on GitHub help you organize and prioritize your work. You can create project boards for specific feature work, comprehensive roadmaps, or even release checklists. With project boards, you have the flexibility to create customized workflows that suit your needs.
 
-### 4. [File Finder] (https://help.github.com/articles/finding-files-on-github/)
+### 4. [File Finder](https://help.github.com/articles/finding-files-on-github/)
 It lets users to navigate through the files in any repository quickly. It lists all files under all folders, you can scroll or type the name of the file you search for. It has a keyboard shortcut too: "t".
 
 
