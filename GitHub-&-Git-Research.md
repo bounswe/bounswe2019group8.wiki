@@ -17,7 +17,7 @@ Another good example because:
 2. Readme file is very detailed, seems to be a great resource many things (such as installation, usage, contributing etc) 
 3. Looks like a fun project to work on
 
-### 3.[Spark](https://github.com/apache/spark), a fast and general cluster computing system for Big Data
+### 3. [Spark](https://github.com/apache/spark), a fast and general cluster computing system for Big Data
 A good example for a GitHub repo, because,
 
 1. It's an example of a well documented open source project and  its readme file has all information and instruction about project.
@@ -40,6 +40,14 @@ A good example for a GitHub repo, because,
 
 Replace github.com with github.githistory.xyz in any file url, it's easy to use
 
+### 6. [LeetCode CLI](https://github.com/skygragon/leetcode-cli), a command line interpreter tool for leetcode.com
+
+1. It's helpful for getting prepared to coding interviews, very functional for especially students like us.
+2. Readme file is very user friendly: sometimes it directs you to documentation and there are examples on how to use that feature. Plus, there's a screen video of how to use the program.
+3. They've used Releases feature unlike many other repos. Each release has the code and the explanation of updates which is very useful to see development of the code over time. 
+4. They don't have a Wiki page but for issues they have labels called "wait for feedback" and "help wanted" which are very handy.
+
+
 # GitHub
 ## GitHub Features
 ### 1. [Commenting on a PR](https://help.github.com/articles/commenting-on-a-pull-request/)
@@ -51,8 +59,10 @@ This is a rather new feature that allows you to suggest a change to some lines f
 ### 3. [Project](https://help.github.com/articles/tracking-the-progress-of-your-work-with-project-boards/)
 Project boards on GitHub help you organize and prioritize your work. You can create project boards for specific feature work, comprehensive roadmaps, or even release checklists. With project boards, you have the flexibility to create customized workflows that suit your needs.
 
+### 4. [File Finder] (https://help.github.com/articles/finding-files-on-github/)
+It lets users to navigate through the files in any repository quickly. It lists all files under all folders, you can scroll or type the name of the file you search for. It has a keyboard shortcut too: "t".
 
-  
+
 ## External Resources
 1. https://www.udacity.com/course/how-to-use-git-and-github--ud775
 
