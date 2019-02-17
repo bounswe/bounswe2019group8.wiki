@@ -60,6 +60,12 @@ Instructions of helping to the project or using the product are explained clearl
 Since there is a lot of possible improvement to the Create React App, it is good to see that a lot of people
 are trying to contribute and communicate.
 
+### 8. [TensorFlow](https://github.com/tensorflow/tensorflow): An open source software library for numerical computation using data flow graphs.
+
+1. It is well documented and It's community is growing. So it is making it easier to understand and contribute machine learning applications such as neural networks.
+2. Its flexible architecture allows for the easy deployment of computation across a variety of platforms (CPUs, GPUs, TPUs), and from desktops to clusters of servers to mobile and edge devices.
+Instructions of helping to the project or using the product are explained clearly.
+3. TensorFlow provides stable Python and C APIs as well as non-guaranteed backwards compatible API's for C++, Go, Java, JavaScript and Swift.
 
 # GitHub
 ## GitHub Features
