@@ -24,6 +24,13 @@ A good example for a GitHub repo, because,
 2. Spark provides high-level APIs in Scala, Java, Python, and R, and an optimized engine that supports general computation graphs for data analysis.
 3. If you are interested in machine learning,  you should check.
 
+### 4. [GuiLite](https://github.com/idea4good/GuiLite), the smallest UI framework
+
+1. It's a tiny code of 5000 lines and supports all platforms, therefore sounds like a fun repo.
+2. Although the Wiki page is quite short, there are recent issues and commits.
+3. The readme page covers many aspects of the program. It contains graphs, demos, visuals and videos.
+4. Therefore GuiLite can be considered a well organized, fun repo.
+
 
 # GitHub
 ## GitHub Features
