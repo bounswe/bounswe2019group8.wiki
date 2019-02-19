@@ -67,6 +67,12 @@ are trying to contribute and communicate.
 Instructions of helping to the project or using the product are explained clearly.
 3. TensorFlow provides stable Python and C APIs as well as non-guaranteed backwards compatible API's for C++, Go, Java, JavaScript and Swift.
 
+### 9. [Professional Programming](https://github.com/charlax/professional-programming): A collection of full-stack resources for programmers
+
+1. It has a wide range of useful information (about like algorithms and data structures, databases, over-engineering etc.) for professional programmers.
+2. It also suggest must-read books, must-read articles and useful courses for professional programmers.
+3. Everyone can contribute the list of resources by opening a PR. Main job of the repository owner is mostly keeping the repo concise.
+
 # GitHub
 ## GitHub Features
 ### 1. [Commenting on a PR](https://help.github.com/articles/commenting-on-a-pull-request/)
