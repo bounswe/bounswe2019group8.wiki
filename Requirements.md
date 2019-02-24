@@ -8,6 +8,18 @@
 7. Google Maps
 8. Trading Equipment
 9. Buy Order
+10. Recommendation system: A system that recommends articles or
+trading equipment to the users based on their histories.
+
+11. Portfolio: A user feature that enables tracking the changes in the trading equipment they are interested in.
+
+12. Alert: A user feature that enables them to notify about trading equipment.
+
+13. Notification: A system feature that gives information to users in accordance with their alerts.
+
+14. Event: A section for users which contains economic events.
+
+
 
 # Project Requirements
 ## 1. Functional Requirements
