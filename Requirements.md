@@ -1,6 +1,9 @@
 # Glossary
-1. User
-2. Guest
+
+1. User: A person who has an account on the community.
+
+2. Guest: A person who is not a member of the community but a visitor.
+
 3. Account
 4. Basic Account, Basic User
 5. Trading Account, Trading User
