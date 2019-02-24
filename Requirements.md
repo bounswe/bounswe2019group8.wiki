@@ -75,3 +75,8 @@
 
 # 2. Non-Functional Requirements
 ## 2.1. Accessibility
+## 2.2. Availability
+## 2.3. Reliability
+## 2.4. Security
+## 2.5. Privacy
+## 2.6. Database
