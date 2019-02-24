@@ -15,6 +15,10 @@ alphabet enough?
 14. Should users be able to change their name, email etc?
 15. Should there be an option “keep me logged in?” when signing in? After how long should the user be logged out automatically, e.g. for security reasons?
 16. What does it mean to "specify location on Google Maps"? Is it by providing the location share link available on Google Maps, or by actually "using" the map on the sign up form? If it is the latter, how should the user interact with the map (for example, frame in Web app, new screen in mobile)?
+17. Is user able to make a change in profit/loss section?
+18. How does the system make predictions about trading equipment?
+19. Can user delete a trading equipment from his/her portfolio?
+
 
 
 
