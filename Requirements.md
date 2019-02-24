@@ -102,9 +102,10 @@ the necessary information such as name, surname, location and e-mail adress.
 #### 1.2.6. Profit
 
 - **1.2.6.1.** System shall have a Profit/Loss section for each user.
-- **1.2.6.2.** System shall allow basic users to see their profit/loss amount in terms of the currency they
+- **1.2.6.2.** This section should be private for each user.
+- **1.2.6.3.** System shall allow basic users to see their profit/loss amount in terms of the currency they
 choose by manually entering their investments.
-- **1.2.6.3.** System shall allow trading users to see their profit/loss amount in terms of the currency they
+- **1.2.6.4.** System shall allow trading users to see their profit/loss amount in terms of the currency they
 choose by both manually entering their investments and using the investments they made in the Traders Platform.
 
 
