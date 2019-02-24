@@ -14,7 +14,8 @@ have all the rights given to the basic users, additionally.
 
 6. Google
 
-7. Google Maps
+7. Google Maps: A service used to retrieve location information. In order to register, users should specify their location
+on Google Maps API provided to the application.
 
 8. Trading Equipment : Materials that can be interacted with various ways such as
 trading, commenting, rating, setting alerts. Indices, stocks, ETFs, commodities, currencies, funds, 
