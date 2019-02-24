@@ -1,9 +1,10 @@
 # Glossary
 
 1. User: A person who is signed in to the system.
+
 2. Guest: A person who is not signed in to the system.
 
-3. Account
+3. Account: A set of application related information individually for each person.
 4. Basic Account, Basic User
 5. Trading Account, Trading User
 6. Google
