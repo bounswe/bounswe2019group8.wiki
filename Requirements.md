@@ -87,6 +87,7 @@ the necessary information such as name, surname, location and e-mail adress.
 - System shall have a recommendation system that recommends articles or trading equipments to users based on their history (what they already follow).
 #### 1.2.3. Ranking
 
+- **1.2.3.1.** System shall allow traders to rank others idea.
 
 #### 1.2.4. Trading Equipments
 
@@ -99,6 +100,12 @@ the necessary information such as name, surname, location and e-mail adress.
 - **1.2.5.3.** System shall allow users to comment and rate ideas of other users.
 - **1.2.5.4.** System shall allow users to comment about trading equipment.
 #### 1.2.6. Profit
+
+- **1.2.6.1.** System shall have a Profit/Loss section for each user.
+- **1.2.6.2.** System shall allow basic users to see their profit/loss amount in terms of the currency they
+choose by manually entering their investments.
+- **1.2.6.3.** System shall allow trading users to see their profit/loss amount in terms of the currency they
+choose by both manually entering their investments and using the investments they made in the Traders Platform.
 
 
 #### 1.2.7. Portfolio
@@ -117,26 +124,25 @@ the necessary information such as name, surname, location and e-mail adress.
 - **1.2.9.3.** System should use Google account to retrieve necessary information for signing up/in.
 - **1.2.9.4.** System shall offer basic functionality to users after signing in and validating their e-mail address.
 
-#### 1.2.10. Feed
-#### 1.2.11. Event
+#### 1.2.10. Event
 
-- **1.2.11.1.** System shall have events section for users which contains economic events. 
-- **1.2.11.2.** Events shall have significance level and country base properties.
-- **1.2.11.3.** Events shall be able to searched, filtered and chased. 
+- **1.2.10.1.** System shall have events section for users which contains economic events. 
+- **1.2.10.2.** Events shall have significance level and country base properties.
+- **1.2.10.3.** Events shall be able to searched, filtered and chased. 
 
-#### 1.2.12. Deployment
+#### 1.2.11. Deployment
 
-- **1.2.12.1.** System shall be able to handle native web and native mobile (Android) clients. (Hybrid applications are not allowed.)
-- **1.2.12.2.** System shall be deployable on a remote and manually configurable server. (Amazon EC2 or Digital Ocean are strongly recommended.)
-#### 1.2.13. Standards
+- **1.2.11.1.** System shall be able to handle native web and native mobile (Android) clients. (Hybrid applications are not allowed.)
+- **1.2.11.2.** System shall be deployable on a remote and manually configurable server. (Amazon EC2 or Digital Ocean are strongly recommended.)
+#### 1.2.12. Standards
 
-- **1.2.13.1.** System shall support W3C Web Annotation Data Model.
-- **1.2.13.2.** System shall follow W3C Web Annotation Protocol.
-- **1.2.13.3.** System shall follow the standards introduced by the World Wide Web Consortium (W3C).
+- **1.2.12.1.** System shall support W3C Web Annotation Data Model.
+- **1.2.12.2.** System shall follow W3C Web Annotation Protocol.
+- **1.2.12.3.** System shall follow the standards introduced by the World Wide Web Consortium (W3C).
 
-#### 1.2.14. Ethics and Legal
+#### 1.2.13. Ethics and Legal
 
-- **1.2.14.1.** System shall handle personal information, contact information, copyrighted contents and license issues according to legal requirements.
+- **1.2.13.1.** System shall handle personal information, contact information, copyrighted contents and license issues according to legal requirements.
 
 ## 2. Non-Functional Requirements
 ### 2.1. Accessibility
