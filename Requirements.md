@@ -1,16 +1,27 @@
 # Glossary
 
-1. User: A person who is signed in to the system.
+1. User: A person who is signed in to the system.User's activities vary accordingly to its registration status.
 
-2. Guest: A person who is not signed in to the system.
+2. Guest: A person who is not signed in to the system, allowed to view price of a trading equipment and read user comments
+about trading equipment.
 
 3. Account: A set of application related information individually for each person.
-4. Basic Account, Basic User
-5. Trading Account, Trading User
+
+4. Basic Account, Basic User: A registered user of Trader system, which can use fundamental functions of the application. 
+
+5. Trading Account, Trading User : Users registered to the system, who are able to invest in any trading equipment and
+have all the rights given to the basic users, additionally.
+
 6. Google
+
 7. Google Maps
-8. Trading Equipment
-9. Buy Order
+
+8. Trading Equipment : Materials that can be interacted with various ways such as
+trading, commenting, rating, setting alerts. Indices, stocks, ETFs, commodities, currencies, funds, 
+bonds and cryptocurrencies are examples.
+
+9. Buy Order: Command given by the trading users, in order to invest on a spesific trading equipment.
+
 10. Recommendation system: A system that recommends articles or
 trading equipment to the users based on their histories.
 
@@ -21,6 +32,12 @@ trading equipment to the users based on their histories.
 13. Notification: A system feature that gives information to users in accordance with their alerts.
 
 14. Event: A section for users which contains economic events.
+
+15. Annotation: A note added by way of comment or explanation. In Trader, commenting on ideas of users or on
+trading equipments serves as annotation. Graphs or figures included in the application should also be annotable.
+
+16. Sign-up: Process which should register the customers into the Trader system. Users are expected to provide
+the necessary information such as name, surname, location and e-mail adress.
 
 
 
