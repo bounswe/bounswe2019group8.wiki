@@ -1,10 +1,24 @@
 # Glossary
+1. User
+2. Account
+3. Basic Account
+4. Google
+5. Google Maps
 
 # Project Requirements
 ## 1. Functional Requirements
 ### 1.1. User Requirements
 #### 1.1.1. Guest
-#### 1.1.2. Auth
+#### 1.1.2. User Authentication and Account Management
+##### 1.1.2.1. Sign Up
+- **1.1.2.1.1.** The system shall allow the user accounts to be of exactly one of the types “basic” or “trader”.
+- **1.1.2.1.2.** The system shall require the user to provide their name, surname, e-mail address and location to be able to create a basic account.
+- **1.1.2.1.3.** The system, when it requires the user to provide their location, shall require the user to provide it using Google Maps.
+- **1.1.2.1.4.** The system should allow the user to use their Google account to provide the necessary sign up information which are available in their Google account and require the rest of the necessary information to be input using text.
+- **1.1.2.1.5.** The system shall obtain the necessary sign up information using text inputs, unless otherwise specified.
+##### 1.1.2.2. Sign Up
+- **1.1.2.1.5.** The system shall allow users to sign in using their Google accounts.
+
 #### 1.1.3. Profile
 #### 1.1.4. Feed
 #### 1.1.5. Communication
