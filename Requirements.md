@@ -1,8 +1,7 @@
 # Glossary
 
-1. User: A person who has an account on the community.
-
-2. Guest: A person who is not a member of the community but a visitor.
+1. User: A person who is signed in to the system.
+2. Guest: A person who is not signed in to the system.
 
 3. Account
 4. Basic Account, Basic User
