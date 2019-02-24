@@ -78,7 +78,9 @@
 
 ## 2. Non-Functional Requirements
 ### 2.1. Accessibility
+- **2.1.1.** The project shall be accessible on Android and Web
 ### 2.2. Availability
+- **2.2.1.** The project shall be available 24/7 to users. (Except during maintenance or unexpected errors)
 ### 2.3. Reliability
 ### 2.4. Security
 ### 2.5. Privacy
