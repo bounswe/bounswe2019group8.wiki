@@ -16,8 +16,8 @@
 - **1.1.2.1.3.** The system, when it requires the user to provide their location, shall require the user to provide it using Google Maps.
 - **1.1.2.1.4.** The system should allow the user to use their Google account to provide the necessary sign up information which are available in their Google account and require the rest of the necessary information to be input using text.
 - **1.1.2.1.5.** The system shall obtain the necessary sign up information using text inputs, unless otherwise specified.
-##### 1.1.2.2. Sign Up
-- **1.1.2.1.5.** The system shall allow users to sign in using their Google accounts.
+##### 1.1.2.2. Sign In
+- **1.1.2.1.5.** The system shall allow users to sign in only using their Google accounts or by providing the necessary sign in information
 
 #### 1.1.3. Profile
 #### 1.1.4. Feed
