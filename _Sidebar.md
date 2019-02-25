@@ -8,4 +8,7 @@
 * [GitHub & Git Research](https://github.com/bounswe/bounswe2019group8/wiki/GitHub-&-Git-Research)
 * [[Communication Plan]]
 
+# Members
+* [[Ceren Tahtasız]]
+
 
