@@ -1,4 +1,5 @@
-Participants: Alper Çakan and Ceren Tahtasız
+Participants: Alper Çakan, Ceren Tahtasız
+
 Date: 26.02.2019
 
 **Answered Questions**
