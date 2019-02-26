@@ -1,7 +1,13 @@
-# Meetings
+# Group Meetings
 * [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-1-Meeting)
 * [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-2-Meeting)
 * [Week 3 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-3-Meeting)
+
+# Customer Meetings
+* [Customer Meeting #2](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%232)
+
+# PS
+* [PS #2](https://github.com/bounswe/bounswe2019group8/wiki/PS-%232)
 
 # Logistics
 * [[Communication Plan]]
@@ -20,4 +26,3 @@
 * [[Yusuf Yüksel]]
 * [[Efe Önal]]
 * [[Sercan Ersoy (Communicator)]]
-
