@@ -19,5 +19,5 @@
 * [[Alper Çakan]]
 * [[Yusuf Yüksel]]
 * [[Efe Önal]]
-* [[Sercan Ersoy]]
+* [[Sercan Ersoy (Communicator)]]
 
