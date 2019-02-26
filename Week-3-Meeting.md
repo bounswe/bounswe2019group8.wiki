@@ -1,10 +1,20 @@
 ## 1. Details
 
-* Location: ETA
+* Location: ETA A5
 * Date: 26.02.2019
-* Time: 17.00 -
+* Time: 17.30 
 
 ## 2. Attendees
+
+* Efe Önal
+* Ahmet Yiğit Gedik
+* Barış Zöngür
+* Alper Çakan
+* Furkan Aydar
+* Yusuf Yüksel
+* Mehmet Can Ünal
+* Sercan Ersoy
+* Ceren Tahtasız
 
 ## 3. Agenda
 
