@@ -3,6 +3,11 @@
 * [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-2-Meeting)
 * [Week 3 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-3-Meeting)
 
+# Projects
+* [Requirements](https://github.com/bounswe/bounswe2019group8/wiki/Requirements)
+* [Personas](https://github.com/bounswe/bounswe2019group8/wiki/Personas)
+* [User Stories and Mockups](https://github.com/bounswe/bounswe2019group8/wiki/Mockups)
+
 # Customer Meetings
 * [Customer Meeting #2](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%232)
 
