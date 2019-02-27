@@ -1,1 +1,5 @@
-![](file:///C:/Users/Baris/Desktop/1no.png)
+![1no](https://user-images.githubusercontent.com/32612235/53515810-ee31ca00-3adb-11e9-9fd6-a311c7993ea0.png)
+![2no](https://user-images.githubusercontent.com/32612235/53515830-f7bb3200-3adb-11e9-8c3c-2c435a071704.png)
+![3no](https://user-images.githubusercontent.com/32612235/53515852-04d82100-3adc-11e9-9515-37133448f274.png)
+![no4 updt](https://user-images.githubusercontent.com/32612235/53515880-115c7980-3adc-11e9-86b1-0d98d11d9932.png)
+![no5 updt](https://user-images.githubusercontent.com/32612235/53515913-20432c00-3adc-11e9-801f-10617b13db80.png)
