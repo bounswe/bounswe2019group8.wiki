@@ -1,0 +1,1 @@
+![](file:///C:/Users/Baris/Desktop/1no.png)
