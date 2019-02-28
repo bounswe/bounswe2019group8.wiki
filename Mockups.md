@@ -1,6 +1,6 @@
 # User Scenario 1 
 ## Flow
-* Trader openes the android application and enters her credentials 
+* Trader opens the android application and enters her credentials. 
 ![1no](https://user-images.githubusercontent.com/32612235/53515810-ee31ca00-3adb-11e9-9fd6-a311c7993ea0.png)
 
 
