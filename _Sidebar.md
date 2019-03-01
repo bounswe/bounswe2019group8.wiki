@@ -32,3 +32,4 @@
 * [[Efe Önal]]
 * [[Sercan Ersoy (Communicator)]]
 * [[Barış Zöngür]]
+* [[Ahmet Yiğit Gedik]]
