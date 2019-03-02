@@ -55,5 +55,36 @@ Taylan signs up to the Traders Platform on Web which his friends mentioned to hi
 * Basic user is able to receive notification from system about recommended articles. (Requirement 1.2.2)
 * Basic user is able to read articles and make comments. (Requirement 1.2.5)
 
+# Salih
+
+![salih](https://cdn.pixabay.com/photo/2016/03/27/17/42/man-1283235_960_720.jpg)
+
+## Background
+
+* Retired literature teacher
+* Interested in economics & investment
+* 65 years old
+* Trader user
+
+## Goals
+
+* Salih wants to develop a basic knowledge in economics and trading.
+* As he is a recently retired teacher, he is just paid a considerable
+amount of retirement money. Using this savings, he wants to establish 
+himself an eldership on welfare.
+
+## User Story
+
+Salih signs up with his Google account to the Traders platform on Web because
+he is not used to using smartphones. Browsing in the homepage, he finds an article
+about an upcoming political event which may affect the fluctuation of the USD/TL.
+Using the events section, he follows that upcoming event and also sets an alert for
+a specific trader user's equipment, USD, in order to get a notification when this 
+user sets the USD below 5 Turkish Liras. After a week, he makes a buy order of
+2000 USD.
+
+## Acceptance Criteria
+
+
 
 
