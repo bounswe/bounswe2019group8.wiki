@@ -27,6 +27,9 @@ She then follows the company to keep track of her stocks and adds the stocks to 
 * Trader is able to add trading equipments to her portfolio which she has shared on her profile page.
 
 # Taylan Aksoy
+
+![taylan](http://www.lasnieves.edu.ar/uca/imgs/foto3.png)
+
 ## Background
 
 * Senior undergraduate student in management department
