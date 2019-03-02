@@ -48,24 +48,26 @@ the necessary information such as name, surname, location and e-mail adress.
 #### 1.1.1. Guests
 - **1.1.1.1.** The system shall allow the guests to view the price of any trading equipment.
 - **1.1.1.2.** The system shall allow the guests to read user comments about trading equipment.
+- **1.1.1.3.** The system shall allow the guests to view articles.
 #### 1.1.2. User Authentication and Account Management
 ##### 1.1.2.1. Sign Up
-- **1.1.2.1.1.** The system shall allow the user accounts to be of exactly one of the types “basic” or “trader”.
+- **1.1.2.1.1.** The system shall allow the user accounts to be either "basic" type or "trader" type.
 - **1.1.2.1.2.** The system shall require the user to provide their name, surname, e-mail address and location to be able to create a **basic** account.
-- **1.1.2.1.3.** The system, when it requires the user to provide their location, shall require the user to provide it using Google Maps.
-- **1.1.2.1.4.** The system should allow the user to use their Google account to provide the necessary sign up information which are available in their Google account and require the rest of the necessary information to be input using text.
-- **1.1.2.1.5.** The system shall obtain the necessary sign up information using text inputs, unless otherwise specified.
+- **1.1.2.1.3.** The system shall require the user to provide their name, surname, e-mail address, location, id number and IBAN to be able to create a **trader** account.
+- **1.1.2.1.4.** The system, when it requires the user to provide their location, shall require the user to provide it using Google Maps.
+- **1.1.2.1.5.** The system should allow the user to use their Google account to provide the necessary sign up information which are available in their Google account and require the rest of the necessary information to be input using text.
+- **1.1.2.1.6.** The system shall obtain the necessary sign up information using text inputs, unless otherwise specified.
 ##### 1.1.2.2. Sign In
-- **1.1.2.1.5.** The system shall allow users to sign in only using their Google accounts or by providing the necessary sign in information
+- **1.1.2.2.1.** The system shall allow users to sign in only using their Google accounts or by providing the necessary sign in information, user name and password.
 
 #### 1.1.3. Trading
-- **1.1.3.1.** The system shall, for the trading users, have a "My Investments" section which shall have the functionalities speficied here (1.1.3)
+- **1.1.3.1.** The system shall, for the trading users, have a "My Investments" section which shall have the functionalities specified here (1.1.3).
 - **1.1.3.2.** The system shall allow the trading users to invest in any trading equipment.
 - **1.1.3.3.** The system shall allow the trading users to make a buy order for a specified rate.
 - **1.1.3.4.** The system shall allow the trading users to set stop/loss limits.
 
 #### 1.1.4. Tracking
-- **1.1.4.1.** The system shall provide each user with a "Profit/Loss" section that is private to the respective users, and this section shall have the functionalities speficied here (1.1.4)
+- **1.1.4.1.** The system shall provide each user with a "Profit/Loss" section that is private to the respective users, and this section shall have the functionalities specified here (1.1.4).
 - **1.1.4.2.** The system shall show both basic and trading users their profit/loss amount, in terms of the currency they choose, by the user manually entering their investments.
 - **1.1.4.3.** The system shall show trading users their profit/loss amount, in terms of the currency they choose, by the user's trading history on the system.
 
