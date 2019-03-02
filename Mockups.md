@@ -17,3 +17,12 @@
 
 * Now the trader goes back to her profile page by clicking exit button. Then she opens her profile by clicking profile button. Her stock can be seen as the only item of her portfolio.
 ![no5 updt](https://user-images.githubusercontent.com/32612235/53515913-20432c00-3adc-11e9-801f-10617b13db80.png)
+
+# User Scenario 2
+## Flow
+* Lorem ipsum
+![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/Sign%20up.PNG?raw=true)
+![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/Profile%20page.PNG?raw=true)
+![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/Search%20page.PNG?raw=true)
+![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/Notification.PNG?raw=true)
+![5.article](https://github.com/bounswe/bounswe2019group8/blob/master/Article.PNG?raw=true)
