@@ -26,4 +26,31 @@ She then follows the company to keep track of her stocks and adds the stocks to 
 * Trader is able to follow trading equipments and other users.
 * Trader is able to add trading equipments to her portfolio which she has shared on her profile page.
 
+# Taylan Aksoy
+## Background
+
+* Senior undergraduate student in management department
+* Interested in economics
+* 22 years old
+* Basic user
+
+## Goals
+
+* Taylan wants to follow economical trends and gain knowledge on economics in general
+* He wants to increase his savings
+* In the future when he has an income he plans to upgrade to a trader account and invest monthly.
+
+## User Story
+
+Taylan signs up to the Traders Platform on Web which his friends mentioned to him. He follows users writing articles and users with high prediction success rate. He receives a notification of a recommended article. He comments on the article.
+
+## Acceptance Criteria
+
+* Basic user is able to sign up. (Requirement 1.1.2.1)
+* Basic user is able to search and sort results with respect to certain criteria. (Requirement 1.2.1)
+* Basic user is able to follow other users. (Requirement 1.2.5.1)
+* Basic user is able to receive notification from system about recommended articles. (Requirement 1.2.2)
+* Basic user is able to read articles and make comments. (Requirement 1.2.5)
+
+
 
