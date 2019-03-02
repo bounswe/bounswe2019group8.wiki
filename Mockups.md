@@ -20,7 +20,7 @@
 
 # User Scenario 2
 ## Flow
-Lorem ipsum
+* Lorem ipsum
 ![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/Sign%20up.PNG?raw=true)
 ![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/Profile%20page.PNG?raw=true)
 ![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/Search%20page.PNG?raw=true)
