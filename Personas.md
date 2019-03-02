@@ -55,9 +55,9 @@ Taylan signs up to the Traders Platform on Web which his friends mentioned to hi
 * Basic user is able to receive notification from system about recommended articles. (Requirement 1.2.2)
 * Basic user is able to read articles and make comments. (Requirement 1.2.5)
 
-# Salih
+# Salih Okutan
 
-![salih](https://cdn.pixabay.com/photo/2016/03/27/17/42/man-1283235_960_720.jpg)
+![salih](https://images.pexels.com/photos/25758/pexels-photo.jpg?auto=compress&cs=tinysrgb&dpr=1&w=500)
 
 ## Background
 
