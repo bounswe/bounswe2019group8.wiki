@@ -71,12 +71,11 @@ the necessary information such as name, surname, location and e-mail adress.
 - **1.1.4.2.** The system shall show both basic and trading users their profit/loss amount, in terms of the currency they choose, by the user manually entering their investments.
 - **1.1.4.3.** The system shall show trading users their profit/loss amount, in terms of the currency they choose, by the user's trading history on the system.
 
-#### 1.1.5. Communication
-#### 1.1.6. Trading Equipments
-#### 1.1.7. Searching
-#### 1.1.8. Verification
-#### 1.1.9. Comments
-#### 1.1.10. Admin
+#### 1.1.5. Comments
+- **1.1.5.1.** The system shall allow users to comment on articles.
+- **1.1.5.2.** The system shall allow users to comment on trading equipment.
+
+#### 1.1.6. Admin
 
 ### 1.2. System Requirements
 #### 1.2.1. Search
