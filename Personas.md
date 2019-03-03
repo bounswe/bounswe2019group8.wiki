@@ -84,6 +84,15 @@ user sets the USD below 5 Turkish Liras. After a week, he makes a buy order of
 2000 USD.
 
 ## Acceptance Criteria
+* Trader user is able to invest in any trading equipment.
+* Trader user is able to make a buy order for a specified rate.
+* Trader user is able to set stop/loss limits.
+* Trader user is able to see their profit/loss amount in terms of the currency
+* Trader user is able to comment on articles and trading equipments.
+* Trader user is able to search trading equipments. 
+* Trader user is able to rank others idea.
+* Trader user is able to trade indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies.
+* Trader user is able to follow other users and trading equipments.
 
 
 
