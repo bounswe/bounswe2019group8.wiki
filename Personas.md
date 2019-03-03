@@ -75,13 +75,9 @@ himself an eldership on welfare.
 
 ## User Story
 
-Salih signs up with his Google account to the Traders platform on Web because
-he is not used to using smartphones. Browsing in the homepage, he finds an article
-about an upcoming political event which may affect the fluctuation of the USD/TL.
-Using the events section, he follows that upcoming event and also sets an alert for
-a specific trader user's equipment, USD, in order to get a notification when this 
-user sets the USD below 5 Turkish Liras. After a week, he makes a buy order of
-2000 USD.
+Salih signs up to the Traders platform on Web because he is not used to using smartphones.
+Browsing in the articles page, he finds an article about an upcoming political event which 
+may affect the fluctuation of the USD/TL. Then he sets an alert for a specific trader user's equipment, USD, in order to get a notification when USD decreases below 5 Turkish Liras. After a week, he makes a buy order of 2000 USD when 1 USD = 4.93 TL.
 
 ## Acceptance Criteria
 * Trader user is able to invest in any trading equipment.
