@@ -1,9 +1,9 @@
 # Glossary
 
- **User**: A person who is signed in to the system.User's activities vary accordingly to its registration status.
+ **User**: A person who is signed into the system.User's activities vary accordingly to its registration status.
 
- **Guest**: A person who is not signed in to the system, allowed to view price of a trading equipment and read user comments
-about trading equipment.
+ **Guest**: A person who is not signed in to the system, allowed to view price of a trading equipment, read user comments
+about trading equipment and see articles written by users.
 
  **Account**: A set of application related information individually for each person.
 
@@ -28,11 +28,11 @@ trading equipment to the users based on their histories.
 
  **Portfolio**: A user feature that enables tracking the changes in the trading equipment they are interested in.
 
- **Alert**: A user feature that enables them to notify about trading equipment.
+ **Alert**: A user feature that enables them to notify about trading equipments which are indices, stocks, ETFs, commodities, currencies,funds, bonds, and cryptocurrencies.
 
- **Notification**: A system feature that gives information to users in accordance with their alerts.
+ **Notification**: A system feature that gives information to users in accordance with their alerts and gives information about users they follow , if they write an article or make a comment.
 
- **Event**: A section for users which contains economic events.
+ **Economic Events**: A user feature in the "Events" section which have different significance levels (e.g., one star, two star, three star) and filterable by users considering their significance level and country base. 
 
  **Annotation**: A note added by way of comment or explanation. In Trader, commenting on ideas of users or on
 trading equipments serves as annotation. Graphs or figures included in the application should also be annotable.
