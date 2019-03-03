@@ -75,7 +75,6 @@ the necessary information such as name, surname, location and e-mail adress.
 - **1.1.5.1.** The system shall allow users to comment on articles.
 - **1.1.5.2.** The system shall allow users to comment on trading equipment.
 
-#### 1.1.6. Admin
 
 ### 1.2. System Requirements
 #### 1.2.1. Search
