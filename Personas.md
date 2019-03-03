@@ -91,5 +91,30 @@ may affect the fluctuation of the USD/TL. Then he sets an alert for a specific t
 * Trader user is able to follow other users and trading equipments.
 
 
+# Ahmet Kazan
 
+![ahmet](https://static-news.moneycontrol.com/static-mcnews/2018/07/Manas-Arora-770x433.jpeg)
+
+## Background
+
+* Software Engineer living in the USA
+* Experienced with trading
+
+## Goals
+
+* Ahmet wants to make the best use of his savings by actively and frequently trading
+* As he has a lot of free time nowadays and has a strong background of trading and math, he closely watches financial events and sets up complex automatic orders.
+
+## User Story
+
+Ahmet signs up to the platform on Web using his Google account. After some (short) time getting used to the platform, now he knows very well about the features of the platform and he has some signifcant investments on this platform. Hearing that there will be an important Fed meeting soon, he sets up an alert for this event. Also, he creates an automatic buy order to buy some gold if the gold/USD ratio drop significantly.
+
+## Acceptance Criteria
+* Trader user is able to invest in any trading equipment.
+* Trader user is able to make a buy order for a specified rate.
+* Trader user is able to set stop/loss limits.
+* Trader user is able to see their profit/loss amount in terms of the currency
+* Trader user is able to search trading equipments.
+* Trader user is able to search events by keyword, country and significance level.
+* Trader user is able to "chase" events.
 
