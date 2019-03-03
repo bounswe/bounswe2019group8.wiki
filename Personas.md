@@ -97,7 +97,7 @@ may affect the fluctuation of the USD/TL. Then he sets an alert for a specific t
 
 ## Background
 
-* Software Engineer living in the USA
+* Software Engineer who resides in the USA
 * Experienced with trading
 
 ## Goals
