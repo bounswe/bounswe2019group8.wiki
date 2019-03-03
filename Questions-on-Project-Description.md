@@ -2,6 +2,8 @@
 
 1. What are the communication channels for users other than articles and comments. Is there a messaging system?
 
+2. Can users comment on events and portfolios? What can they comment on exactly?
+
 # Questions with Answers
 
 1. Does system will make predictions about trading equipment or only users? 
