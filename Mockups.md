@@ -48,3 +48,17 @@
 
 * After a week, he makes a buy order of 2000 USD when 1 USD = 4.93 TL.
 ![4.buy](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/salih%20buy.PNG)
+
+# User Scenario 4
+## Flow
+* Ahmet signs up to the platform on Web using his Google account.
+![1.signup](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/ahmet2.png)
+
+* After some (short) time getting used to the platform, now he knows very well about the features of the platform and he has some signifcant investments on this platform.
+![2.article](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/ahmet4.png)
+
+* Hearing that there will be an important Fed meeting soon, he sets up an alert for this event.
+![3.alert](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/ahmet3.png)
+
+* Also, he creates an automatic buy order to buy some gold if the gold/USD ratio drop significantly.
+![4.buy](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/ahmet1.png)
