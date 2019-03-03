@@ -34,3 +34,4 @@
 * [[Barış Zöngür]]
 * [[Ahmet Yiğit Gedik]]
 * [Furkan Aydar](https://github.com/bounswe/bounswe2019group8/wiki/Furkan-Aydar)
+* [[Ali Özden]]
