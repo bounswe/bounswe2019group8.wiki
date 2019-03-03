@@ -34,3 +34,17 @@
 
 * After clicking the article name, he is directed to article page. He reads the article and leaves a comment.
 ![5.article](https://github.com/bounswe/bounswe2019group8/blob/master/Article.PNG?raw=true)
+
+# User Scenario 3
+## Flow
+* Salih signs up to the Traders platform on Web because he is not used to using smartphones. 
+![1.signup](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/sign%20up%20salih.PNG)
+
+* Browsing in the articles page, he finds an article about an upcoming political event which may affect the fluctuation of the USD/TL.
+![2.article](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/salih%20article.PNG)
+
+* Then he sets an alert for a specific trader user's equipment, USD, in order to get a notification when USD decreases below 5 Turkish Liras.
+![3.alert](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/salih%20alert.PNG)
+
+* After a week, he makes a buy order of 2000 USD when 1 USD = 4.93 TL.
+![4.buy](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/salih%20buy.PNG)
