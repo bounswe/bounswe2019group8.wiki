@@ -152,11 +152,11 @@ choose by both manually entering their investments and using the investments the
 ## 2. Non-Functional Requirements
 ### 2.1. Accessibility
 - **2.1.1.** The system shall be accessible on Android and Web.
-- **2.1.2.** The system shall be compatible with Chrome , Firefox, Safari, IE 9 or higher version.
+- **2.1.2.** The system shall be compatible with at least Chrome 70, Firefox 64, IE 11 or higher version.
 - **2.1.3.** The system shall be compatible with Android 5.1 or higher version.
 - **2.1.4.** The system shall have responsive UI for different screen resolutions for both Android devices and web browsers.
 ### 2.2. Availability
-- **2.2.1.** The system shall be available 24/7 to users. (Except during maintenance or unexpected errors)
+- **2.2.1.** The system shall have at least 97% uptime. (Except during maintenance or unexpected errors)
 - **2.2.2.** The system should be under maintenance every Tuesday between 2.00 am and 2.15 am regularly.
 - **2.2.3.** If there exists an ongoing maintenance, the system should inform users about the estimated termination of the construction at least one day before maintenance.
 ### 2.3. Reliability
@@ -173,4 +173,4 @@ choose by both manually entering their investments and using the investments the
 ### 2.6. Database
 - **2.6.1.** The system shall encrypt personal data of users with RSA before storing them in the database.
 - **2.6.2.** The database architecture should have trigger functionality in the case of unexpected network issues in the middle of value exchanges between users.
-- **2.6.3.** The database architecture should handle queries less than 0.1 second.
+- **2.6.3.** The database architecture should handle 97% of the queries less than in 0.1 second.
