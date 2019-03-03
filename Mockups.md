@@ -20,9 +20,17 @@
 
 # User Scenario 2
 ## Flow
-* Lorem ipsum
+* Taylan signs up to Traders Platform as a basic user by manually filling the fields. He specifies his location by marking his place on Google Maps.
 ![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/Sign%20up.PNG?raw=true)
+
+* After signing up, his profile page is created. He edits his profile and adds more information.
 ![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/Profile%20page.PNG?raw=true)
+
+* He lists all users by sorting them according to their prediction rate. 
 ![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/Search%20page.PNG?raw=true)
+
+* He follows the user with highest prediction success rate. Then, he gets a notification. This notification is an article recommendation from Traders Platform.
 ![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/Notification.PNG?raw=true)
+
+* After clicking the article name, he is directed to article page. He reads the article and leaves a comment.
 ![5.article](https://github.com/bounswe/bounswe2019group8/blob/master/Article.PNG?raw=true)
