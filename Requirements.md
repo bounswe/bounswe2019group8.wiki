@@ -7,7 +7,8 @@ about trading equipment and see articles written by users.
 
  **Account**: A property which every user who signed-up to the system owns and which links users to the Trader, allowing them to use the following functionalities of the system : Signing in, giving buy orders, creating and editing their own 
 portfolio, annotating(through comments), setting alerts, receiving notifications, following economic events, investing
-on trading equipments, searching users or trading equipments, viewing articles.
+on trading equipments, searching users or trading equipments, viewing articles. Given list of functions may vary due to
+the user's Account type.
 
  **Basic Account, Basic User**: A registered user of Trader system, which can use fundamental functions of the application, namely: learning their profit/loss state according to their investments done manually, commenting on articles
 and trading equipments, filtering and following economic events, viewing articles. Alias, basic users can benefit from
