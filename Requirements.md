@@ -147,21 +147,25 @@ choose by both manually entering their investments and using the investments the
 
 ## 2. Non-Functional Requirements
 ### 2.1. Accessibility
-- **2.1.1.** The system shall be accessible on Android and Web
-- **2.1.2.** The system shall be compatible with popular Android devices and web browsers.
-- **2.1.3.** The system shall be compatible various screen sizes and resolutions on both Android devices and computers.
+- **2.1.1.** The system shall be accessible on Android and Web.
+- **2.1.2.** The system shall be compatible with Chrome , Firefox, Safari, IE 9 or higher version.
+- **2.1.3.** The system shall be compatible with Android 5.1 or higher version.
+- **2.1.4.** The system shall have responsive UI for different screen resolutions for both Android devices and web browsers.
 ### 2.2. Availability
 - **2.2.1.** The system shall be available 24/7 to users. (Except during maintenance or unexpected errors)
-- **2.2.2.** If there exists an ongoing maintenance, the system should inform users about the estimated termination of the construction.
+- **2.2.2.** The system should be under maintenance every Tuesday between 2.00 am and 2.15 am regularly.
+- **2.2.3.** If there exists an ongoing maintenance, the system should inform users about the estimated termination of the construction at least one day before maintenance.
 ### 2.3. Reliability
-- **2.2.1.** The system should generate a proper log file for debugging purposes if an error occurs.
+- **2.3.1.** The system should generate a proper log file which includes server reports, error logs and user activities when an error occurs.
 ### 2.4. Security
 - **2.4.1.** The system should remind users to change their password after using it 1 year.
-- **2.4.2.** The system should not allow user to login for 10 minutes after 5 unsuccessful login attempts.
-- **2.4.3.** The system should session expiration if a user is inactive for 5 minutes.
+- **2.4.2.** The system should require passwords to contain number of characters between 8 and 20; must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain whitespace.
+- **2.4.3.** The system should not allow user to login for 10 minutes after 5 unsuccessful login attempts.
+- **2.4.4.** The system should session expiration if a user is inactive for 5 minutes.
+- **2.4.5.** The system should have human verification tool (reCAPTCHA) to prevent bots.
 ### 2.5. Privacy
-- **2.5.1.** The system shall secure the private data of users.
-- **2.5.2.** The system should have human verification tools to prevent bots.
+- **2.5.1.** The system shall secure the private data of users according to [information privacy law](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf).
 ### 2.6. Database
-- **2.6.1.** The system shall encrypt personal data of users before storing them in the database.
-- **2.6.2.** The database architecture should handle queries fast enough.
+- **2.6.1.** The system shall encrypt personal data of users with RSA before storing them in the database.
+- **2.6.2.** The database architecture should have trigger functionality in the case of unexpected network issues in the middle of value exchanges between users.
+- **2.6.3.** The database architecture should handle queries less than 0.1 second.
