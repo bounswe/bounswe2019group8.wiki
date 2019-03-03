@@ -1,7 +1,6 @@
 # About
 
-I am a junior student at Bogazici University, double majoring in computer engineering and mathematics . I am interested in watching movies and TV shows.
-
+I am a junior student at Bogazici University, double majoring in computer engineering and mathematics.
 # Skills
 * C/C++, Java, Python, Kotlin
 
