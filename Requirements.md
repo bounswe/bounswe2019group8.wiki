@@ -5,14 +5,16 @@
  **Guest**: A person who is not signed in to the system, allowed to view price of a trading equipment, read user comments
 about trading equipment and see articles written by users.
 
- **Account**: A set of application related information individually for each person.
+ **Account**: A property which every user who signed-up to the system owns and which links users to the Trader, allowing them to use the following functionalities of the system : Signing in, giving buy orders, creating and editing their own 
+portfolio, annotating(through comments), setting alerts, receiving notifications, following economic events, investing
+on trading equipments, searching users or trading equipments, viewing articles.
 
- **Basic Account, Basic User**: A registered user of Trader system, which can use fundamental functions of the application. 
+ **Basic Account, Basic User**: A registered user of Trader system, which can use fundamental functions of the application, namely: learning their profit/loss state according to their investments done manually, commenting on articles
+and trading equipments, filtering and following economic events, viewing articles. Alias, basic users can benefit from
+all the functionalities that Trader users have, except investing directly on trading equipments through our service.
 
  **Trading Account, Trading User** : Users registered to the system, who are able to invest in any trading equipment and
 have all the rights given to the basic users, additionally.
-
- **Google**:
 
  **Google Maps**: A service used to retrieve location information. In order to register, users should specify their location
 on Google Maps API provided to the application.
@@ -21,7 +23,8 @@ on Google Maps API provided to the application.
 trading, commenting, rating, setting alerts. Indices, stocks, ETFs, commodities, currencies, funds, 
 bonds and cryptocurrencies are examples.
 
- **Buy Order**: Command given by the trading users, in order to invest on a spesific trading equipment.
+ **Buy Order**: Command given by the trading users, in order to invest on a specific trading equipment at a 
+specific price.
 
  **Recommendation system**: A system that recommends articles or
 trading equipment to the users based on their histories.
@@ -38,7 +41,7 @@ trading equipment to the users based on their histories.
 trading equipments serves as annotation. Graphs or figures included in the application should also be annotable.
 
  **Sign-up**: Process which should register the customers into the Trader system. Users are expected to provide
-the necessary information such as name, surname, location and e-mail adress.
+information depending on their preference of user type. In order to sign-up, basic users should provide their name, surname, e-mail address and location whereas trader users should provide their name, surname, e-mail address, location, id number and IBAN.
 
 
 
