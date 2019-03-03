@@ -1,43 +1,43 @@
 # Glossary
 
- User: A person who is signed in to the system.User's activities vary accordingly to its registration status.
+ **User**: A person who is signed in to the system.User's activities vary accordingly to its registration status.
 
- Guest: A person who is not signed in to the system, allowed to view price of a trading equipment and read user comments
+ **Guest**: A person who is not signed in to the system, allowed to view price of a trading equipment and read user comments
 about trading equipment.
 
- Account: A set of application related information individually for each person.
+ **Account**: A set of application related information individually for each person.
 
- Basic Account, Basic User: A registered user of Trader system, which can use fundamental functions of the application. 
+ **Basic Account, Basic User**: A registered user of Trader system, which can use fundamental functions of the application. 
 
- Trading Account, Trading User : Users registered to the system, who are able to invest in any trading equipment and
+ **Trading Account, Trading User** : Users registered to the system, who are able to invest in any trading equipment and
 have all the rights given to the basic users, additionally.
 
- Google
+ **Google**:
 
- Google Maps: A service used to retrieve location information. In order to register, users should specify their location
+ **Google Maps**: A service used to retrieve location information. In order to register, users should specify their location
 on Google Maps API provided to the application.
 
- Trading Equipment : Materials that can be interacted with various ways such as
+ **Trading Equipment** : Materials that can be interacted with various ways such as
 trading, commenting, rating, setting alerts. Indices, stocks, ETFs, commodities, currencies, funds, 
 bonds and cryptocurrencies are examples.
 
- Buy Order: Command given by the trading users, in order to invest on a spesific trading equipment.
+ **Buy Order**: Command given by the trading users, in order to invest on a spesific trading equipment.
 
- Recommendation system: A system that recommends articles or
+ **Recommendation system**: A system that recommends articles or
 trading equipment to the users based on their histories.
 
- Portfolio: A user feature that enables tracking the changes in the trading equipment they are interested in.
+ **Portfolio**: A user feature that enables tracking the changes in the trading equipment they are interested in.
 
- Alert: A user feature that enables them to notify about trading equipment.
+ **Alert**: A user feature that enables them to notify about trading equipment.
 
- Notification: A system feature that gives information to users in accordance with their alerts.
+ **Notification**: A system feature that gives information to users in accordance with their alerts.
 
- Event: A section for users which contains economic events.
+ **Event**: A section for users which contains economic events.
 
- Annotation: A note added by way of comment or explanation. In Trader, commenting on ideas of users or on
+ **Annotation**: A note added by way of comment or explanation. In Trader, commenting on ideas of users or on
 trading equipments serves as annotation. Graphs or figures included in the application should also be annotable.
 
- Sign-up: Process which should register the customers into the Trader system. Users are expected to provide
+ **Sign-up**: Process which should register the customers into the Trader system. Users are expected to provide
 the necessary information such as name, surname, location and e-mail adress.
 
 
