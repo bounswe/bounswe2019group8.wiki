@@ -4,7 +4,7 @@
 ![1no](https://user-images.githubusercontent.com/32612235/53515810-ee31ca00-3adb-11e9-9fd6-a311c7993ea0.png)
 
 
-* After login, trader is at the profile page and she searches for textile company stocks. Trader can go for her portfolio or prediction success rate pages via the buttons below. 
+* After login, trader is at the profile page and she searches for textile company stocks. Trader can go for her portfolio via the button below. Her weighted prediction success rate can be observed by the gold stars while she could use the button below in order to see the details on her prediction success rate.
 ![2no](https://user-images.githubusercontent.com/32612235/53515830-f7bb3200-3adb-11e9-8c3c-2c435a071704.png)
 
 
