@@ -157,6 +157,7 @@ choose by both manually entering their investments and using the investments the
 - **2.2.3.** If there exists an ongoing maintenance, the system should inform users about the estimated termination of the construction at least one day before maintenance.
 ### 2.3. Reliability
 - **2.3.1.** The system should generate a proper log file which includes server reports, error logs and user activities when an error occurs.
+- **2.3.2.** The system should create backup file everyday.
 ### 2.4. Security
 - **2.4.1.** The system should remind users to change their password after using it 1 year.
 - **2.4.2.** The system should require passwords to contain number of characters between 8 and 20; must contain at least one lowercase letter, one uppercase letter, one numeric digit, but cannot contain whitespace.
