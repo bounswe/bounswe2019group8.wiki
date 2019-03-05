@@ -4,6 +4,9 @@
 
 2. Can users comment on events and portfolios? What can they comment on exactly?
 
+3. Is our platform just a connection between trade equipment providers and who requests them, or should we
+also provide trade equipments(i.e. does the system itself have a pool of trade equipments? ) .
+
 # Questions with Answers
 
 1. Does system will make predictions about trading equipment or only users? 
