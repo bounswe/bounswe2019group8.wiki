@@ -1,26 +1,42 @@
-## Agenda 
-1. Examine project description
-2. Prepare questions regarding project
-3. To start documenting requirements elicitation
-4. Sharing workload of updating Wiki
+## 1. Details
 
-## Who participated
-Efe Önal, Ahmet Yiğit Gedik, Barış Zöngür, Alper Çakan, Furkan Aydar, Yusuf Yüksel, Mehmet Can Ünal, Sercan Ersoy, Ceren Tahtasız, Ali Özden
+* Location: BM, Room: A5
+* Date: 19.02.2019
+* Time: 18.00 
 
-## Where
-CMPE A5
+## 2. Attendees
 
-## When
-19 February 2019, 18.00
+* Barış Zöngür
+* Ahmet Yiğit Gedik
+* Efe Önal
+* Alper Çakan
+* Furkan Aydar
+* Yusuf Yüksel
+* Mehmet Can Ünal
+* Sercan Ersoy
+* Ceren Tahtasız
+* Ali Özden
 
-## Discussion
-1. Categories of requirements
-2. Labor division
-3. Meeting details
+## 3. Agenda
 
-## Action 
-1. Created preliminary requirements document and questions document.
-2. Decided on requirements elicitation document titles.
-3. Created a Slack group to communicate easier.
-4. Updated communication plan. 
-5. Divided workload for requirements document. 
+* **3.1.** Examining project description.
+* **3.2.** Preparing questions regarding project.
+* **3.3.** To start documenting requirements elicitation.
+* **3.4.** Sharing workload of updating Wiki.
+
+## 4. Discussions
+
+* **4.1.** We discussed categories of Requirements, how should we classify it. 
+* **4.2.** We discussed the labor division and divided the work among ourselves.
+
+## 5. Actions
+
+|    ID    | Who | What | Deadline | 
+| :------: | :-: | :--: | :------: | 
+| **5.1.** | Sercan - Ali | Non-functional Parts of Requirements Document ([#4](https://github.com/bounswe/bounswe2019group8/issues/4))| 24 02 Sunday 23:59|
+| **5.2.** | Furkan - Yusuf | Glossary Part of Requirements Document ([#5](https://github.com/bounswe/bounswe2019group8/issues/5)) | 24 02 Sunday 23:59|
+| **5.3.** | Efe - Alper - Barış | User Requirements Part of Requirements Document ([#6](https://github.com/bounswe/bounswe2019group8/issues/6)) | 24 02 Sunday 23:59|-
+| **5.4.** | Ceren - Mehmet Can - Ahmet | System Requirements Part of Requirements Document ([#7](https://github.com/bounswe/bounswe2019group8/issues/7)) | 24 02 Sunday 23:59|
+
+
+
