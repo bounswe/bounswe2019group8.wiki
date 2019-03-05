@@ -9,7 +9,7 @@
 * [User Stories and Mockups](https://github.com/bounswe/bounswe2019group8/wiki/Mockups)
 
 # Customer Meetings
-* [Customer Meeting #2](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%231)
+* [Customer Meeting #1](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%231)
 * [Customer Meeting #2](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%232)
 
 # PS
