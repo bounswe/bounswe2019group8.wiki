@@ -2,6 +2,7 @@
 * [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-1-Meeting)
 * [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-2-Meeting)
 * [Week 3 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-3-Meeting)
+* [Week 4 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-4-Meeting)
 
 # Projects
 * [Requirements](https://github.com/bounswe/bounswe2019group8/wiki/Requirements)
