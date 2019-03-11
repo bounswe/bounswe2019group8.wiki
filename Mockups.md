@@ -21,44 +21,44 @@
 # User Scenario 2
 ## Flow
 * Taylan signs up to Traders Platform as a basic user by manually filling the fields. He specifies his location by marking his place on Google Maps.
-![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/Sign%20up.PNG?raw=true)
+![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/Sign%20Up.PNG?raw=true)
 
 * After signing up, his profile page is created. He edits his profile and adds more information.
-![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/Profile%20page.PNG?raw=true)
+![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/Profile%20page.PNG?raw=true)
 
 * He lists all users by sorting them according to their prediction rate. 
-![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/Search%20page.PNG?raw=true)
+![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/Search%20page.PNG?raw=true)
 
 * He follows the user with highest prediction success rate. Then, he gets a notification. This notification is an article recommendation from Traders Platform.
-![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/Notification.PNG?raw=true)
+![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/Notification.PNG?raw=true)
 
 * After clicking the article name, he is directed to article page. He reads the article and leaves a comment.
-![5.article](https://github.com/bounswe/bounswe2019group8/blob/master/Article.PNG?raw=true)
+![5.article](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/Article.PNG?raw=true)
 
 # User Scenario 3
 ## Flow
 * Salih signs up to the Traders platform on Web because he is not used to using smartphones. 
-![1.signup](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/sign%20up%20salih.PNG)
+![1.signup](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/images/mockups/sign%20up%20salih.PNG)
 
 * Browsing in the articles page, he finds an article about an upcoming political event which may affect the fluctuation of the USD/TL.
-![2.article](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/salih%20article.PNG)
+![2.article](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/images/mockups/salih%20article.PNG)
 
 * Then he sets an alert for a specific trader user's equipment, USD, in order to get a notification when USD decreases below 5 Turkish Liras.
-![3.alert](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/salih%20alert.PNG)
+![3.alert](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/images/mockups/salih%20alert.PNG)
 
 * After a week, he makes a buy order of 2000 USD when 1 USD = 4.93 TL.
-![4.buy](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/salih%20buy.PNG)
+![4.buy](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/images/mockups/salih%20buy.PNG)
 
 # User Scenario 4
 ## Flow
 * Ahmet signs up to the platform on Web using his Google account.
-![1.signup](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/ahmet2.png)
+![1.signup](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/images/mockups/ahmet2.png)
 
 * After some (short) time getting used to the platform, now he knows very well about the features of the platform and he has some signifcant investments on this platform.
-![2.article](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/ahmet4.png)
+![2.article](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/images/mockups/ahmet4.png)
 
 * Hearing that there will be an important Fed meeting soon, he sets up an alert for this event.
-![3.alert](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/ahmet3.png)
+![3.alert](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/images/mockups/ahmet3.png)
 
 * Also, he creates an automatic buy order to buy some gold if the gold/USD ratio drop significantly.
-![4.buy](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/ahmet1.png)
+![4.buy](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/images/mockups/ahmet1.png)
