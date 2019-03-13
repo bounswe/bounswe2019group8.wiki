@@ -1,21 +1,29 @@
-# User Scenario 1 
+# Scenario 1 (Ilayda Baser)
 ## Flow
 * Ilayda opens the android application and enters her credentials. 
 ![1no](https://user-images.githubusercontent.com/32612235/53515810-ee31ca00-3adb-11e9-9fd6-a311c7993ea0.png)
 
 
-* After login, Ilayda is at the profile page and she searches for textile company stocks. She can go for her portfolio via the button below. Her weighted prediction success rate can be observed by the gold stars while she could use the graphics button below in order to see the details on her prediction success rate.
+* After login, Ilayda is on the profile page and she searches for textile company stocks. She can go for her portfolio via the button below. Her weighted prediction success rate can be observed by the gold stars while she could use the graphics button below in order to see the details on her prediction success rate.
 ![2no](https://user-images.githubusercontent.com/32612235/53515830-f7bb3200-3adb-11e9-8c3c-2c435a071704.png)
 
-
-* Ilayda enables the pricing filter so the trading equipment that exceeds her budget are not visible to her. She picks an offer of her choice (Velvet Textile) from the increasingly ordered list.
+# Scenario 2 (Ilayda Baser)
+## Preconditions
+* Ilayda has already logged into the system and she is on her profile page.
+## Flow
+* Ilayda searches for textile company stock enabling the price filter so the offers which exceed her budget are not visible to her. She picks an offer of her choice (Velvet Textile) from the increasingly ordered list.
 ![3no](https://user-images.githubusercontent.com/32612235/53515852-04d82100-3adc-11e9-9515-37133448f274.png)
 
 
 * After picking the offer, Ilayda is at the purchasing page. She chooses one stock of Velvet Company, she buys it. Then she follows Velvet Company and adds her stock to her portfolio.
 ![no4 updt](https://user-images.githubusercontent.com/32612235/53515880-115c7980-3adc-11e9-86b1-0d98d11d9932.png)
 
-* Now Ilayda goes back to her profile page by clicking exit button (Arrow shaped button on the top-right corner). Then she opens her portfolio by clicking the portfolio button (the blue case button). Her stock can be seen as the only item of her portfolio.
+# Scenario 3 (Ilayda Baser)
+## Preconditions
+* Ilayda has already logged into the system and she is on her profile page.
+* She opens her portfolio by clicking the portfolio button (the blue case button).
+## Flow
+* Her stock can be seen as the only item of her portfolio.
 ![no5 updt](https://user-images.githubusercontent.com/32612235/53515913-20432c00-3adc-11e9-801f-10617b13db80.png)
 
 # User Scenario 2
