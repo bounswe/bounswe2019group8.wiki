@@ -1,10 +1,7 @@
 # Ilayda Baser - Textile Exporter
 ## Background
 
-* Graduated Istanbul Technical University Textile Engineering 
-* Ambitious Trader
-* 32 years old
-* Already signed up to the system as a trader.
+* Ilayda is 32 years old and she has graduated from Istanbul Technical University, Textile Engineering Department. While practicing engineering, she wants to make more by trading and investing. As she is doing so, she thinks that she is more likely to make profit if she invests on companies from an industry she has knowledge of, textile. 
 
 ## Goals
 
@@ -13,10 +10,9 @@
 
 ## User Story
 
-Ilayda Baser is a textile exporter. In this scenario, she first logs into the system as a trader on her Android mobile phone. She then searches for stocks of various textile companies. Her financial situation is not very bright, so the prices are really important for her. 
+Ilayda Baser is a trader user who is going to make an investment for the first time. In this scenario, she first logs into the system as a trader on her Android mobile phone. She then searches for stocks of various textile companies. Sadly however, her financial situation is not very bright, so the prices are really important for her. 
 She searches for textile company stocks, by filtering the stocks by price.
-She finds a company, Latin Velvet, who's stock prices are convenient for Ilayda. She purchases 0.01% share of the company. 
-She then follows the company to keep track of her stocks and adds the stocks to her portfolio.
+She finds a company, Latin Velvet, who's stock prices are convenient for Ilayda. She purchases 0.01% share of the company for 16599 USD. Since this is her first and only investment, she immediately follows the company and adds the stocks to her portfolio. Ilayda really hopes this investment goes well and she is very excited.
 
 ## Acceptance Criteria
 
@@ -117,4 +113,3 @@ Ahmet signs up to the platform on Web using his Google account. After some (shor
 * Trader user is able to search trading equipments.
 * Trader user is able to search events by keyword, country and significance level.
 * Trader user is able to "chase" events.
-
