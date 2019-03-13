@@ -66,7 +66,7 @@ information depending on their preference of user type. In order to sign-up, bas
 
 #### 1.1.3. Trading
 - **1.1.3.1.** The system shall, for the trading users, have a "My Investments" section which shall have the functionalities specified here (1.1.3).
-- **1.1.3.2.** The system shall allow the trading users to invest in any trading equipment.
+- **1.1.3.2.** The system shall allow the trading users to invest on any trading equipment.
 - **1.1.3.3.** The system shall allow the trading users to make a buy order for a specified rate.
 - **1.1.3.4.** The system shall allow the trading users to set stop/loss limits.
 
