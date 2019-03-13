@@ -86,6 +86,7 @@ information depending on their preference of user type. In order to sign-up, bas
 - **1.2.1.1.** System shall support searching for users and trading equipments considering all information available.
 - **1.2.1.2.** System shall support semantic search.
 - **1.2.1.3.** System shall support location based search.
+- **1.2.1.4.** System shall support filtering for search results.
 #### 1.2.2. Recommendation
 
 - System shall have a recommendation system that recommends articles or trading equipments to users based on their history (what they already follow).
