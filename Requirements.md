@@ -7,7 +7,7 @@ about trading equipment and see articles written by users.
 
  **Account**: A property which every user who signed-up to the system owns and which links users to the Trader, allowing them to use the following functionalities of the system : Signing in, giving buy orders, creating and editing their own 
 portfolio, annotating(through comments), setting alerts, receiving notifications, following economic events, investing
-on trading equipments, searching users or trading equipments, viewing articles. Given list of functions may vary due to
+on trading equipments, searching users or trading equipments and filtering the search results, viewing articles. Given list of functions may vary due to
 the user's Account type.
 
  **Basic Account, Basic User**: A registered user of Trader system, which can use fundamental functions of the application, namely: learning their profit/loss state according to their investments done manually, commenting on articles
@@ -83,10 +83,9 @@ information depending on their preference of user type. In order to sign-up, bas
 ### 1.2. System Requirements
 #### 1.2.1. Search
 
-- **1.2.1.1.** System shall support searching for users and trading equipments considering all information available.
+- **1.2.1.1.** System shall support searching for users and trading equipments considering all information available and filtering the search results.
 - **1.2.1.2.** System shall support semantic search.
 - **1.2.1.3.** System shall support location based search.
-- **1.2.1.4.** System shall support filtering for search results.
 #### 1.2.2. Recommendation
 
 - System shall have a recommendation system that recommends articles or trading equipments to users based on their history (what they already follow).
