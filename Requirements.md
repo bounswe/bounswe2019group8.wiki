@@ -116,7 +116,8 @@ choose by both manually entering their investments and using the investments the
 #### 1.2.7. Portfolio
 
 - **1.2.7.1.** System shall ensure each user has at least one portfolio.
-- **1.2.7.2.** Portfolios shall be able to renamed, edited, shared and followed (if already shared). 
+- **1.2.7.2.** Portfolios shall be able to renamed, edited, shared and followed (if already shared).
+- **1.2.7.3.** System shall allow users to add any trading equipment to their portfolios. 
 
 #### 1.2.8. Notifications
 
