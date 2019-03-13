@@ -22,9 +22,9 @@ She then follows the company to keep track of her stocks and adds the stocks to 
 
 * Trader is able to search for any trading equipment. (Requirement 1.2.1.1)
 * Trader is able to filter search results according to prices. (Requirement 1.2.1.4)
-* Trader is able to purchase trading equipments.
-* Trader is able to follow trading equipments and other users.
-* Trader is able to add trading equipments to her portfolio which she has shared on her profile page.
+* Trader is able to make buy order for trading equipments. (Requirement 1.1.3.2)
+* Trader is able to follow trading equipments and other users. (Requirement 1.2.5.1)
+* Trader is able to add trading equipments to her portfolio which she has shared on her profile page. (Requirements 1.2.7.2 and 1.2.7.3)
 
 # Taylan Aksoy
 
