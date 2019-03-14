@@ -10,7 +10,8 @@
 * [Personas](https://github.com/bounswe/bounswe2019group8/wiki/Personas)
 * [User Stories and Mockups](https://github.com/bounswe/bounswe2019group8/wiki/Mockups)
 * **Diagrams**
-  * [Use Case Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Use-Case-Diagram)   
+  * [Use Case Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Use-Case-Diagram)
+  * [Class Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Class-Diagram)
 
 # Customer Meetings
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%231)
