@@ -15,6 +15,7 @@
 # Customer Meetings
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%231)
 * [Customer Meeting #2](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%232)
+* [Customer Meeting #5](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%235)
 
 # PS
 * [PS #2](https://github.com/bounswe/bounswe2019group8/wiki/PS-%232)
