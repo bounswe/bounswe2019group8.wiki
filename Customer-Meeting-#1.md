@@ -1,6 +1,6 @@
-Participants: Sercan Ersoy
+**Participants:** Sercan Ersoy
 
-Date: 22.02.2019
+**Date:** 22.02.2019
 
 **Answered Questions**
 
