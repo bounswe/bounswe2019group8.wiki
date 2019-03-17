@@ -31,7 +31,8 @@ She finds a company, Latin Velvet, who's stock prices are convenient for Ilayda.
 
 ## Background
 
-* Senior undergraduate student in management department
+* Senior undergraduate student in management department at Bogazici University
+* Lives in Sariyer/Istanbul
 * Interested in economics
 * 22 years old
 * Basic user
