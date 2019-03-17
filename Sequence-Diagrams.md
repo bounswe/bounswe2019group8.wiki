@@ -18,3 +18,10 @@
 
 # Filtering Events by Significance Level
 ![7no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/filter-economic-events-significance-level-sequence-diagram.png)
+
+# Calculate Profit/Loss Manually
+![8no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/ProfitLoss_manual.png)
+
+# Calculate Profit/Loss
+![9no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/ProfitLoss.png)
+
