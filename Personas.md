@@ -117,7 +117,7 @@ may affect the fluctuation of the USD/TL. Then he sets an alert for a specific t
 
 ## User Story
 
-Ahmet signs up to the platform on Web using his Google account. After some (short) time getting used to the platform, now he knows very well about the features of the platform and he has some signifcant investments on this platform. Hearing that there will be an important Fed meeting soon, he sets up an alert for this event. Also, he creates an automatic buy order to buy some gold if the gold/USD ratio drop significantly.
+Ahmet signs up to the platform on Web using his Google account. After some (short) time getting used to the platform, now he knows very well about the features of the platform and he has some significant investments on this platform. Hearing that there will be an important Fed meeting soon, he sets up an alert for this event. Also, he creates an automatic buy order to buy some gold if the gold/USD ratio drop significantly.
 
 ## Acceptance Criteria
 * Trader user is able to invest in any trading equipment.
