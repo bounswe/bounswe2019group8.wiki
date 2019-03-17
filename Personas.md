@@ -43,7 +43,7 @@ She finds a company, Latin Velvet, who's stock prices are convenient for Ilayda.
 * In the future when he has an income he plans to upgrade to a trader account and invest monthly.
 
 ## Precondition-1
-* He has already singed in to system and he see the profile page now.
+* He has already singed in to the system and he sees his profile page now.
 
 ## User Story-1
 * He searches users by using prediction success rate filter.
@@ -51,7 +51,7 @@ She finds a company, Latin Velvet, who's stock prices are convenient for Ilayda.
 
 ## Precondition-2
 * He has already signed in to the system and made a search in the system.
-* He see search page now.
+* He sees search page now.
 
 ## User Story-2
 * He receives a notification of a recommended article. He makes comment about the article.
