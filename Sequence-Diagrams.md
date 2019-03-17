@@ -25,3 +25,8 @@
 # Calculate Profit/Loss
 ![9no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/ProfitLoss.png)
 
+# Search Economic Events
+![10no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/economic-event-search.png)
+
+# Semantic Search For Users/Trading Equipments
+![11no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/semantic-search.png)
