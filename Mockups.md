@@ -29,33 +29,33 @@
 # User Scenario 2
 ## Flow
 * Taylan signs up to Traders Platform as a basic user by manually filling the fields. He specifies his location by marking his place on Google Maps.
-![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/Sign-Up.PNG)
+![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan1.PNG)
 
 * After signing up, his profile page is created. He edits his profile and adds more information.
-![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/Profile-page.PNG)
+![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan2.PNG)
 
 * He lists all users by sorting them according to their prediction rate. 
-![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/Search-page.PNG)
+![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan3.PNG)
 
 * He follows the user with highest prediction success rate. Then, he gets a notification. This notification is an article recommendation from Traders Platform.
-![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/Notification.PNG)
+![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan4.PNG)
 
 * After clicking the article name, he is directed to article page. He reads the article and leaves a comment.
-![5.article](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/Article.PNG)
+![5.article](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan5.PNG)
 
 # User Scenario 3
 ## Flow
 * Salih signs up to the Traders platform on Web because he is not used to using smartphones. 
-![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/sign-up-salih.PNG)
+![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih1.PNG)
 
 * Browsing in the articles page, he finds an article about an upcoming political event which may affect the fluctuation of the USD/TL.
-![2.article](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih-article.PNG)
+![2.article](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih2.PNG)
 
 * Then he sets an alert for a specific trader user's equipment, USD, in order to get a notification when USD decreases below 5 Turkish Liras.
-![3.alert](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih-alert.PNG)
+![3.alert](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih3.PNG)
 
 * After a week, he makes a buy order of 2000 USD when 1 USD = 4.93 TL.
-![4.buy](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih-buy.PNG)
+![4.buy](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih4.PNG)
 
 # User Scenario 4
 ## Flow
