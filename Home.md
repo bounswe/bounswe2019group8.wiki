@@ -12,6 +12,7 @@
 * **Diagrams**
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Class-Diagram)
+  * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group8/wiki/Sequence-Diagrams)
 
 # Customer Meetings
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%231)
@@ -34,13 +35,13 @@
 * [GitHub & Git Research](https://github.com/bounswe/bounswe2019group8/wiki/GitHub-&-Git-Research)
 
 # Members
-* [[Ceren Tahtasız]]
-* [[Mehmet Can Ünal]]
-* [[Alper Çakan]]
-* [[Yusuf Yüksel]]
-* [[Efe Önal]]
-* [[Sercan Ersoy (Communicator)]]
-* [[Barış Zöngür]]
-* [[Ahmet Yiğit Gedik]]
-* [[Furkan Aydar]]
-* [[Ali Özden]]
+* [Ceren Tahtasız](https://github.com/bounswe/bounswe2019group8/wiki/Ceren-Tahtas%C4%B1z)
+* [Mehmet Can Ünal](https://github.com/bounswe/bounswe2019group8/wiki/Mehmet-Can-%C3%9Cnal)
+* [Alper Çakan](https://github.com/bounswe/bounswe2019group8/wiki/Alper-%C3%87akan)
+* [Yusuf Yüksel](https://github.com/bounswe/bounswe2019group8/wiki/Yusuf-Y%C3%BCksel)
+* [Efe Önal](https://github.com/bounswe/bounswe2019group8/wiki/Efe-%C3%96nal)
+* [Sercan Ersoy (Communicator)](https://github.com/bounswe/bounswe2019group8/wiki/Sercan-Ersoy-%28Communicator%29)
+* [Barış Zöngür](https://github.com/bounswe/bounswe2019group8/wiki/Bar%C4%B1%C5%9F-Z%C3%B6ng%C3%BCr)
+* [Ahmet Yiğit Gedik](https://github.com/bounswe/bounswe2019group8/wiki/Ahmet-Yi%C4%9Fit-Gedik)
+* [Furkan Aydar](https://github.com/bounswe/bounswe2019group8/wiki/Furkan-Aydar)
+* [Ali Özden](https://github.com/bounswe/bounswe2019group8/wiki/Ali-%C3%96zden)
