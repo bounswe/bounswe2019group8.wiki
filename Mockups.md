@@ -42,7 +42,7 @@
 * He has followed the person with the highest prediction success rate on USD/TRY
 * He sees search page now.
 ## Flow
-* When he is in the search page, the system sends him a notification of a recommended article. Then, he clicks to the notification to read article "Introduction to Trading Using Traders Platform".
+* When he is in the search page, the system sends him a notification of a recommended article. Then, he clicks the notification to read article "Introduction to Trading Using Traders Platform".
 ![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan2-1.PNG)
 
 * After clicking the article name, he is directed to article page. He reads the article and leaves a comment.
