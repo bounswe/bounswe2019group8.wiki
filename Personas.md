@@ -58,7 +58,7 @@ She finds a company, Latin Velvet, who's stock prices are convenient for Ilayda.
 
 ## Acceptance Criteria
 
-* Basic user is able to sign up. (Requirement 1.1.2.1)
+* Basic user is able to sign in. (Requirement 1.1.2.2.1)
 * Basic user is able to search and sort results with respect to certain criteria. (Requirement 1.2.1)
 * Basic user is able to follow other users. (Requirement 1.2.5.1)
 * Basic user is able to receive notification from system about recommended articles. (Requirement 1.2.2)
