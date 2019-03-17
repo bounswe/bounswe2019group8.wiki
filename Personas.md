@@ -1,4 +1,7 @@
-# Ilayda Baser - Textile Exporter
+# Ilayda Baser
+
+![ilayda](http://new.hatch.macleay.net/wp-content/uploads/2017/12/400x551xAmanda_Rose.jpg.pagespeed.ic.YRKpXTkTxC.jpg)
+
 ## Background
 
 * Ilayda is 32 years old and she has graduated from Istanbul Technical University, Textile Engineering Department. While practicing engineering, she wants to make more by trading and investing. As she is doing so, she thinks that she is more likely to make profit if she invests on companies from an industry she has knowledge of, textile. 
