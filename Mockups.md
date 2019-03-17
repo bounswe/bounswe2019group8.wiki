@@ -67,7 +67,7 @@
 * Ahmet signs up to the platform on Web using his Google account.
 ![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/ahmet-kazan/ahmet2.png)
 
-* After some (short) time getting used to the platform, now he knows very well about the features of the platform and he has some signifcant investments on this platform.
+* After some (short) time getting used to the platform, now he knows very well about the features of the platform and he has some significant investments on this platform.
 ![2.article](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/ahmet-kazan/ahmet4.png)
 
 * Hearing that there will be an important Fed meeting soon, he sets up an alert for this event.
