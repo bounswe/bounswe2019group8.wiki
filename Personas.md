@@ -39,9 +39,19 @@ She finds a company, Latin Velvet, who's stock prices are convenient for Ilayda.
 * He wants to increase his savings
 * In the future when he has an income he plans to upgrade to a trader account and invest monthly.
 
-## User Story
+## Precondition-1
+* He has already singed in to system and he see the profile page now.
 
-Taylan signs up to the Traders Platform on Web which his friends mentioned to him. He follows users writing articles and users with high prediction success rate. He receives a notification of a recommended article. He comments on the article.
+## User Story-1
+* He searches users by using prediction success rate filter.
+* He fallows another user. 
+
+## Precondition-2
+* He has already signed in to the system and made a search in the system.
+* He see search page now.
+
+## User Story-2
+* He receives a notification of a recommended article. He makes comment about the article.
 
 ## Acceptance Criteria
 
