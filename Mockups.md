@@ -28,12 +28,12 @@
 
 # Scenario 4 (Taylan Aksoy)
 ## Preconditions
-* He has already singed in to the system and he sees his profile page now.
+* He has already signed in to the system and he sees his profile page now.
 ## Flow
-* Taylan has already signed in to the system and the system displays his profile page. He clicks to the search button in order to make a search by using filters.
+* Taylan has already signed in to the system and the system displays his profile page. He clicks to the search button in order to make a sorted search.
 ![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan1-1.PNG)
 
-* He lists all users by sorting them according to their prediction rate on USD/TRY and follows user with the highest prediction success rate by clicking follow button.
+* He lists all users by sorting them according to their prediction success rate on USD/TRY and follows user with the highest prediction success rate by clicking the follow button.
 ![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan1-2.PNG)
 
 # Scenario 5 (Taylan Aksoy)
@@ -42,7 +42,7 @@
 * He has followed the person with the highest prediction success rate on USD/TRY
 * He sees search page now.
 ## Flow
-* When he is in the search page, the system sends him a notification about recommended article. Then, he clicks to the article name to read article "Introduction to Treading Using Traders Platform". 
+* When he is in the search page, the system sends him a notification of a recommended article. Then, he clicks to the notification to read article "Introduction to Trading Using Traders Platform".
 ![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan2-1.PNG)
 
 * After clicking the article name, he is directed to article page. He reads the article and leaves a comment.
