@@ -27,7 +27,7 @@
 ![no5 updt](https://user-images.githubusercontent.com/32612235/53515913-20432c00-3adc-11e9-801f-10617b13db80.png)
 
 # Taylan Aksoy(Scenario-1)
-##Preconditions
+## Preconditions
 * He has already singed in to the system and he sees his profile page now.
 ## Flow
 * Taylan has already signed in to the system and the system displays his profile page. He clicks to the search button in order to make a search by using filters.
