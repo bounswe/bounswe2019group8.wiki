@@ -9,3 +9,6 @@
 
 # Writing an Article
 ![write-article](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/write-article.png)
+
+# Commenting on Article
+![5no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/commenting-on-article.png)
