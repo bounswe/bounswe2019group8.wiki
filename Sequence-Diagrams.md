@@ -11,10 +11,6 @@
 ![write-article](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/write-article.png)
 
 
-# Commenting on Article
-![5no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/commenting_on_article.png)
-
-
 # Filtering Events by Country
 ![6no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/filter-economic-events-country-sequence-diagram.png)
 
