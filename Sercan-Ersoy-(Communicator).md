@@ -1,6 +1,6 @@
 # About
 
-Currently, I am a junior computer engineering student at Bogazici University. I am interested in computer science and music. I love singing, playing guitar, learning different instruments. I also sang in choirs and conducted a choir.
+Currently, I am a junior computer engineering student at Bogazici University. I am interested in computer science and music. I love singing, playing guitar, learning how to play different instruments. I also sang in choirs and conducted a choir.
 
 # Skills
 * C/C++
