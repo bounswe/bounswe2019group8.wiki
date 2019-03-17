@@ -26,18 +26,19 @@
 * Her stock can be seen as the only item of her portfolio.
 ![no5 updt](https://user-images.githubusercontent.com/32612235/53515913-20432c00-3adc-11e9-801f-10617b13db80.png)
 
-# User Scenario 2
+# Taylan Aksoy(Scenario-1)
 ## Flow
-* Taylan signs up to Traders Platform as a basic user by manually filling the fields. He specifies his location by marking his place on Google Maps.
-![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan1.PNG)
 
-* After signing up, his profile page is created. He edits his profile and adds more information.
+* Taylan has already signed in to the system and the system displays his profile page.
 ![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan2.PNG)
 
-* He lists all users by sorting them according to their prediction rate. 
+* He lists all users by sorting them according to their prediction rate and fallows user with the highest prediction success rate by clicking follow button.
 ![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan3.PNG)
 
-* He follows the user with highest prediction success rate. Then, he gets a notification. This notification is an article recommendation from Traders Platform.
+# Taylan Aksoy(Scenario-2)
+## Flow
+
+* When he is in the search page, the system sends him a notification about recommended article. Then, he clicks to the article's name to read article "Introduction to Treading Using Traders Platform". 
 ![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan4.PNG)
 
 * After clicking the article name, he is directed to article page. He reads the article and leaves a comment.
