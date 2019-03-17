@@ -29,7 +29,7 @@
 # Taylan Aksoy(Scenario-1)
 ## Flow
 
-* Taylan has already signed in to the system and the system displays his profile page.
+* Taylan has already signed in to the system and the system displays his profile page. He clicks to the search button in order to make a search by using filters.
 ![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan2.PNG)
 
 * He lists all users by sorting them according to their prediction rate and fallows user with the highest prediction success rate by clicking follow button.
@@ -38,7 +38,7 @@
 # Taylan Aksoy(Scenario-2)
 ## Flow
 
-* When he is in the search page, the system sends him a notification about recommended article. Then, he clicks to the article's name to read article "Introduction to Treading Using Traders Platform". 
+* When he is in the search page, the system sends him a notification about recommended article. Then, he clicks to the article name to read article "Introduction to Treading Using Traders Platform". 
 ![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan4.PNG)
 
 * After clicking the article name, he is directed to article page. He reads the article and leaves a comment.
