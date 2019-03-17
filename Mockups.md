@@ -26,29 +26,29 @@
 * Her stock can be seen as the only item of her portfolio.
 ![no5 updt](https://user-images.githubusercontent.com/32612235/53515913-20432c00-3adc-11e9-801f-10617b13db80.png)
 
-# Taylan Aksoy(Scenario-1)
+# Scenario 4 (Taylan Aksoy)
 ## Preconditions
 * He has already singed in to the system and he sees his profile page now.
 ## Flow
 * Taylan has already signed in to the system and the system displays his profile page. He clicks to the search button in order to make a search by using filters.
-![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan2.PNG)
+![2.profile](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan1-1.PNG)
 
 * He lists all users by sorting them according to their prediction rate on USD/TRY and follows user with the highest prediction success rate by clicking follow button.
-![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan3.PNG)
+![3.search](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan1-2.PNG)
 
-# Taylan Aksoy(Scenario-2)
+# Scenario 5 (Taylan Aksoy)
 ## Preconditions
 * He has already signed in to the system and made a search in the system.
 * He has followed the person with the highest prediction success rate on USD/TRY
 * He sees search page now.
 ## Flow
 * When he is in the search page, the system sends him a notification about recommended article. Then, he clicks to the article name to read article "Introduction to Treading Using Traders Platform". 
-![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan4.PNG)
+![4.notification](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan2-1.PNG)
 
 * After clicking the article name, he is directed to article page. He reads the article and leaves a comment.
-![5.article](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan5.PNG)
+![5.article](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/taylan-aksoy/taylan2-2.PNG)
 
-# User Scenario 3
+# Scenario 6 (Salih Okutan)
 ## Flow
 * Salih signs up to the Traders platform on Web because he is not used to using smartphones. 
 ![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih1.PNG)
@@ -62,7 +62,7 @@
 * After a week, he makes a buy order of 2000 USD when 1 USD = 4.93 TL.
 ![4.buy](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih4.PNG)
 
-# User Scenario 4
+# Scenario 7 (Ahmet Kazan)
 ## Flow
 * Ahmet signs up to the platform on Web using his Google account.
 ![1.signup](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/ahmet-kazan/ahmet1.png)
