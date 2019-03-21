@@ -1,2 +1,2 @@
-[Click](https://www.lucidchart.com/invitations/accept/49769284-7cf3-49b5-9bc7-0cba978acbbd) if you'd like to see on [lucidchart](https://www.lucidchart.com/invitations/accept/49769284-7cf3-49b5-9bc7-0cba978acbbd)
-![](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/use-case-diagram.png)
+[Click](https://www.lucidchart.com/invitations/accept/fc05d1db-695d-47cb-9e8c-fe0f92543377) if you'd like to see on [lucidchart](https://www.lucidchart.com/invitations/accept/fc05d1db-695d-47cb-9e8c-fe0f92543377)
+![](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/Use-Case-Diagram-V2.png)
