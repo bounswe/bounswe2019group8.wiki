@@ -1,3 +1,3 @@
-[Click](https://www.lucidchart.com/invitations/accept/4b5c85d7-d199-4e9f-b6f6-48cf07521197) to see it on Lucidchart.
+[Click](https://www.lucidchart.com/invitations/accept/826b0d54-cc09-488b-9350-8a331f781c90) to see it on Lucidchart.
 
-![](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/class-diagram1.png)
+![class-diagram](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/class-diagram.png)
