@@ -1,8 +1,8 @@
 # Login
-![1no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/Login-Sequence-Diagram.png)
+![1no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/Login-Sequence-DiagramV2.png)
 
 # Following an Economic Event
-![2no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/following-an-economic-event-sequnce-diagram.png)
+![2no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/following-an-economic-event-sequnce-diagram-2.png)
 
 # Rating an Article
 [Click](https://www.lucidchart.com/invitations/accept/9f20e062-b92e-4944-b7a0-951eeda1ac77) to see it on Lucidchart.
