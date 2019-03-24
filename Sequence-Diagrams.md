@@ -30,9 +30,11 @@
 ![9no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/ProfitLoss.png)
 
 # Search Economic Events
+[Click](https://www.lucidchart.com/documents/edit/217b07ae-7b7c-43d3-9770-18e8bace37e1/0) to see it on Lucidchart.
 ![10no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/economic-event-search.png)
 
 # Semantic Search For Users/Trading Equipments
+[Click](https://www.lucidchart.com/documents/edit/0de921fe-8a09-4ea0-bcdf-d927e30c235c/0) to see it on Lucidchart.
 ![11no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/semantic-search.png)
 
 # View Trading Equipment
