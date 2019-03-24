@@ -16,10 +16,12 @@
 ![5no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/commenting_on_article.png)
 
 # Filtering Events by Country
-![6no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/filter-economic-events-country-sequence-diagram.png)
+[Click](https://www.lucidchart.com/documents/edit/a6a88d8c-f6a9-4e8b-ac07-1a670817e12d/0#) to see it on Lucidchart.
+![6no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/filter-economic-events-country-sequence-diagram1.png)
 
 # Filtering Events by Significance Level
-![7no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/filter-economic-events-significance-level-sequence-diagram.png)
+[Click](https://www.lucidchart.com/documents/edit/1bcfb983-c8a2-476f-9af4-b26e57fe12a6/0) to see it on Lucidchart.
+![7no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/filter-economic-events-significance-level-sequence-diagram1.png)
 
 # Calculate Profit/Loss Manually
 ![8no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/ProfitLoss_manual.png)
