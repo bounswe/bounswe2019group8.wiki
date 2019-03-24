@@ -34,3 +34,9 @@
 
 # Semantic Search For Users/Trading Equipments
 ![11no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/semantic-search.png)
+
+# View Trading Equipment
+![12no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/View%20treq.pdf)
+
+# Read an Article
+![13no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/read%20art.pdf)
