@@ -5,10 +5,12 @@
 ![2no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/following-an-economic-event-sequnce-diagram.png)
 
 # Rating an Article
-![rate-article](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/rate-article.png)
+[Click](https://www.lucidchart.com/invitations/accept/9f20e062-b92e-4944-b7a0-951eeda1ac77) to see it on Lucidchart.
+![rate-article](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/new-rate-article.png)
 
 # Writing an Article
-![write-article](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/write-article.png)
+[Click](https://www.lucidchart.com/invitations/accept/ffbababb-4171-46f2-b0dd-70a7972a53c9) to see it on Lucidchart.
+![write-article](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/new-write-article.png)
 
 # Commenting on Article
 ![5no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/commenting_on_article.png)
