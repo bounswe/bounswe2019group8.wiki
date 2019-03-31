@@ -2,6 +2,8 @@
 
 * Communicator: Sercan Ersoy 
 * Note taker: Ceren Tahtasız
+* Weekly agenda preparer: Ahmet Yiğit Gedik 
+* Typo checker: Furkan Aydar
 
 | Who | Why | When | Where | How |
 |:-:|:-:|:-:|:-:|:-:|
@@ -11,8 +13,6 @@
 | Team and Customer | Interaction with customer | When needed | Classroom or Online | Face-to-face or Piazza |
 | All team members | Project related issues | All the time | Online | Github or Slack |
 
-
-Agenda will be prepared weekly on mondays by a selected group member who was decided on meeting.
 
 ## Customers
 
