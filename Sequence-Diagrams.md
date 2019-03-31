@@ -12,8 +12,8 @@
 [Click](https://www.lucidchart.com/invitations/accept/ffbababb-4171-46f2-b0dd-70a7972a53c9) to see it on Lucidchart.
 ![write-article](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/new-write-article.png)
 
-# Commenting on Article
-![5no](https://github.com/bounswe/bounswe2019group8/blob/master/images/diagrams/sequence-diagrams/commenting_on_article.png)
+# Commenting on Trading Equipment 
+
 
 # Filtering Events by Country
 [Click](https://www.lucidchart.com/documents/edit/a6a88d8c-f6a9-4e8b-ac07-1a670817e12d/0#) to see it on Lucidchart.
