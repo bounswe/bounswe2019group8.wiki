@@ -1,1 +1,0 @@
-![project-plan](deliverables/Project_Plan.pdf "Project Plan PDF")
