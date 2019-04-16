@@ -1,1 +1,1 @@
-![project-plan](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Project_Plan.pdf)
+![project-plan](bounswe2019group8/deliverables/Project_Plan.pdf "Project Plan PDF")
