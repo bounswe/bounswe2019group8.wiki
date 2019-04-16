@@ -25,6 +25,7 @@
 * [PS #2](https://github.com/bounswe/bounswe2019group8/wiki/PS-%232)
 * [PS #3](https://github.com/bounswe/bounswe2019group8/wiki/PS-%233)
 * [PS #5](https://github.com/bounswe/bounswe2019group8/wiki/PS-%235)
+* [PS #8](https://github.com/bounswe/bounswe2019group8/wiki/PS-%238)
 
 # Logistics
 * [[Communication Plan]]
