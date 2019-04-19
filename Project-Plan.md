@@ -1,1 +1,1 @@
-[Project Plan](bounswe2019group8/deliverables/Project_Plan.pdf)
+[Project Plan](deliverables/Project_Plan.pdf)
