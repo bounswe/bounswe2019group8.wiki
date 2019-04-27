@@ -6,6 +6,7 @@
 * [Week 5 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-5-Meeting)
 * [Week 7 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-7-Meeting)
 * [Week 8 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-8-Meeting)
+* [Week 10 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-10-Meeting)
 
 # Project
 * [Requirements](https://github.com/bounswe/bounswe2019group8/wiki/Requirements)
@@ -15,7 +16,6 @@
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group8/wiki/Sequence-Diagrams)
-* [Project Plan](https://github.com/bounswe/bounswe2019group8/wiki/Project-Plan)
 
 # Customer Meetings
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%231)
