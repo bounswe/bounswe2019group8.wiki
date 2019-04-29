@@ -10,8 +10,8 @@
 
 # Project
 * [Requirements](https://github.com/bounswe/bounswe2019group8/wiki/Requirements)
-* [Personas](https://github.com/bounswe/bounswe2019group8/wiki/Personas)
-* [User Stories and Mockups](https://github.com/bounswe/bounswe2019group8/wiki/Mockups)
+* [Personas and User Stories](https://github.com/bounswe/bounswe2019group8/wiki/Personas)
+* [Mockups](https://github.com/bounswe/bounswe2019group8/wiki/Mockups)
 * **Diagrams**
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Class-Diagram)
