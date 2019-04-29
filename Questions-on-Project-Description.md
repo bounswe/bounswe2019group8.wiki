@@ -1,11 +1,6 @@
 # Questions with No Answers
 
-1. What are the communication channels for users other than articles and comments. Is there a messaging system?
-
-2. Can users comment on events and portfolios? What can they comment on exactly?
-
-3. Is our platform just a connection between trade equipment providers and who requests them, or should we
-also provide trade equipments(i.e. does the system itself have a pool of trade equipments? ) .
+None
 
 # Questions with Answers
 
@@ -76,3 +71,15 @@ also provide trade equipments(i.e. does the system itself have a pool of trade e
 17. Is user able to make a change in profit/loss section? 
 
 `Of course. A new investment can be added manually by the user.`
+
+18. What are the communication channels for users other than articles and comments. Is there a messaging system?
+
+`No, messaging system is not a requirement. It is up to you.`
+
+19. Can users comment on events and portfolios? What can they comment on exactly?
+
+`They must comment on trading equipments, articles. Commenting on an event is optional. Portfolio mustn't be commented on.`
+
+20. Is the platform just a connection between trade equipment providers and who requests them, or should it also provide trade equipments?
+
+`It is just an interconnection between providers and who requests.`
