@@ -1,3 +1,9 @@
+# Practice App
+* App: http://18.188.149.114/
+* API: http://18.188.149.114:8080
+
+Example Page: http://18.188.149.114/tr-eqs/msft (Comments left about the stock MSFT)
+
 # Group Meetings
 * [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-1-Meeting)
 * [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-2-Meeting)
