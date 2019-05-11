@@ -1,6 +1,7 @@
 # Practice App
 * App: http://18.188.149.114/
 * API: http://18.188.149.114:8080
+* API Docs: https://documenter.getpostman.com/view/2365580/S1LySmQB
 
 Example Page: http://18.188.149.114/tr-eqs/msft (Comments left about the stock MSFT)
 
