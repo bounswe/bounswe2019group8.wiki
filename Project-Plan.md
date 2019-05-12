@@ -1,1 +1,1 @@
-![project-plan](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Project Plan(Ass 7 Update).png)
+![project-plan](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Project%20Plan(Ass%207%20Update).png)
