@@ -31,3 +31,4 @@
 | :------: | :-: | :--: | :------: | 
 | **5.1.** | Volkan Yılmaz, İsmet Dağlı | Going through requirements document | 27 September Friday 23:59 |
 | **5.2.** | All team | Updating requirements, personas, mock-ups and design diagrams | 1 October Tuesday 13.00 |
+| **5.3.** | Ceren Tahtasız | Uploading new picture to README | 1 October Tuesday 13.00 |
