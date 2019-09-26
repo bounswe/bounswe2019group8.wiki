@@ -48,4 +48,5 @@
 * [Barış Zöngür](https://github.com/bounswe/bounswe2019group8/wiki/Bar%C4%B1%C5%9F-Z%C3%B6ng%C3%BCr)
 * [Furkan Aydar](https://github.com/bounswe/bounswe2019group8/wiki/Furkan-Aydar)
 * [Ali Özden](https://github.com/bounswe/bounswe2019group8/wiki/Ali-%C3%96zden)
+* [İsmet Dağlı](https://github.com/bounswe/bounswe2019group8/wiki/%C4%B0smet-Da%C4%9Fl%C4%B1)
 * [Volkan Yılmaz](https://github.com/bounswe/bounswe2019group8/wiki/Volkan-Yılmaz)
