@@ -56,7 +56,7 @@
 * Browsing in the articles page, he finds an article about an upcoming political event which may affect the fluctuation of the USD/TL.
 ![2.article](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih2.PNG)
 
-* Then he sets an alert for a specific trader user's equipment, USD, in order to get a notification when USD decreases below 5 Turkish Liras.
+* Then he sets an alert for a specific trader user's equipment, USD buying price, in order to get a notification when USD buying rate for TL decreases below 5.
 ![3.alert](https://github.com/bounswe/bounswe2019group8/blob/master/images/mockups/salih-okutan/salih3.PNG)
 
 * After a week, he makes a buy order of 2000 USD when 1 USD = 4.93 TL.
