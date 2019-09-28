@@ -6,6 +6,7 @@
 Example Page: http://18.188.149.114/tr-eqs/msft (Comments left about the stock MSFT)
 
 # Group Meetings
+## CMPE352
 * [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-1-Meeting)
 * [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-2-Meeting)
 * [Week 3 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-3-Meeting)
@@ -15,6 +16,9 @@ Example Page: http://18.188.149.114/tr-eqs/msft (Comments left about the stock M
 * [Week 8 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-8-Meeting)
 * [Week 10 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-10-Meeting)
 * [Week 12 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-12-Meeting)
+
+## CMPE451
+* [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-1-Meeting)
 
 # Project
 * [Requirements](https://github.com/bounswe/bounswe2019group8/wiki/Requirements)
@@ -27,15 +31,21 @@ Example Page: http://18.188.149.114/tr-eqs/msft (Comments left about the stock M
 * [Project Plan](https://github.com/bounswe/bounswe2019group8/wiki/Project-Plan)
 
 # Customer Meetings
+## CMPE352
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%231)
 * [Customer Meeting #2](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%232)
 * [Customer Meeting #5](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%235)
 
+## CMPE451
+
 # PS
+## CMPE 352
 * [PS #2](https://github.com/bounswe/bounswe2019group8/wiki/PS-%232)
 * [PS #3](https://github.com/bounswe/bounswe2019group8/wiki/PS-%233)
 * [PS #5](https://github.com/bounswe/bounswe2019group8/wiki/PS-%235)
 * [PS #8](https://github.com/bounswe/bounswe2019group8/wiki/PS-%238)
+
+## CMPE 451
 
 # Logistics
 * [[Communication Plan]]
