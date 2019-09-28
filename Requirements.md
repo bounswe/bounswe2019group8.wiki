@@ -32,7 +32,7 @@ trading equipment to the users based on their histories.
 
  **Portfolio**: A user feature that enables tracking the changes in the trading equipment they are interested in.
 
- **Alert**: A user feature that enables them to notify about trading equipments which are indices, stocks, ETFs, commodities, currencies,funds, bonds, and cryptocurrencies.
+ **Alert**: A user feature that enables them to be notified about trading equipments which are indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies; when these equipments' selling or buying price reaches above or below some predefined threshold.
 
  **Notification**: A system feature that gives information to users in accordance with their alerts and gives information about users they follow , if they write an article or make a comment.
 
