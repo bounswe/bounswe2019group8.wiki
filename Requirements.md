@@ -12,7 +12,7 @@ the user's Account type.
 
  **Basic Account, Basic User**: A registered user of Trader system, which can use fundamental functions of the application, namely: learning their profit/loss state according to their investments done manually, commenting on articles
 and trading equipments, filtering and following economic events, viewing articles. Alias, basic users can benefit from
-all the functionalities that Trader users have, except investing directly on trading equipments through our service.
+all the functionalities that Trader users have, except investing directly on trading equipment through our service.
 
  **Trading Account, Trading User** : Users registered to the system, who are able to invest in any trading equipment and
 have all the rights given to the basic users, additionally.
@@ -34,12 +34,11 @@ trading equipment to the users based on their histories.
 
  **Alert**: A user feature that enables them to be notified about trading equipments which are indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies; when these equipments' selling or buying price reaches above or below some predefined threshold.
 
- **Notification**: A system feature that gives information to users in accordance with their alerts and gives information about users they follow , if they write an article or make a comment.
+ **Notification**: A system feature that gives information to users in accordance with their alerts and gives information about users they follow, if they write an article or make a comment.
 
- **Economic Events**: A user feature in the "Events" section which have different significance levels (e.g., one star, two star, three star) and filterable by users considering their significance level and country base. 
+ **Economic Events**: A user feature in the "Events" section which has different significance levels (e.g., one star, two stars, three stars) and filterable by users considering their significance level and country base. 
 
- **Annotation**: A note added by way of comment or explanation. In Trader, commenting on ideas of users or on
-trading equipments serves as annotation. Graphs or figures included in the application should also be annotable.
+ **Annotation**: A note added by way of comment or explanation. Users can comment on trading equipment and user articles. Although trading users and basic users can both make and read the comments, guest users can only read them.
 
  **Sign-up**: Process which should register the customers into the Trader system. Users are expected to provide
 information depending on their preference of user type. In order to sign-up, basic users should provide their name, surname, e-mail address and location whereas trader users should provide their name, surname, e-mail address, location, id number and IBAN.
