@@ -24,15 +24,21 @@
 * [Project Plan](https://github.com/bounswe/bounswe2019group8/wiki/Project-Plan)
 
 # Customer Meetings
+## CMPE352
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%231)
 * [Customer Meeting #2](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%232)
 * [Customer Meeting #5](https://github.com/bounswe/bounswe2019group8/wiki/Customer-Meeting-%235)
 
+## CMPE451
+
 # PS
+## CMPE 352
 * [PS #2](https://github.com/bounswe/bounswe2019group8/wiki/PS-%232)
 * [PS #3](https://github.com/bounswe/bounswe2019group8/wiki/PS-%233)
 * [PS #5](https://github.com/bounswe/bounswe2019group8/wiki/PS-%235)
 * [PS #8](https://github.com/bounswe/bounswe2019group8/wiki/PS-%238)
+
+## CMPE 451
 
 # Logistics
 * [[Communication Plan]]
