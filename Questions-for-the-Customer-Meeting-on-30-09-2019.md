@@ -1,0 +1,1 @@
+1. The project description (weakly) implies that the guests should not be able to access the user portofolios. Should they be allowed or not?
