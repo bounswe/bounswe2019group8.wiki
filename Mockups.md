@@ -11,8 +11,8 @@
 ## Preconditions
 * Ilayda has already logged into the system and she is on her profile page.
 ## Flow
-* Ilayda searches for textile company stock enabling the price filter so the offers which exceed her budget are not visible to her. She picks an offer of her choice (Velvet Textile) from the increasingly ordered list.
-![3no](https://user-images.githubusercontent.com/32612235/53515852-04d82100-3adc-11e9-9515-37133448f274.png)
+* Ilayda searches for textile company stock. She picks an offer of her choice (Velvet Textile) from the increasingly ordered list.
+![Screenshot (19) v2](https://user-images.githubusercontent.com/25989731/65883925-a1c7a900-e3a0-11e9-95de-3c1c6dd83f1c.png)
 
 
 * After picking the offer, Ilayda is at the purchasing page. She chooses one stock of Velvet Company, she buys it. Then she follows Velvet Company and adds her stock to her portfolio.
