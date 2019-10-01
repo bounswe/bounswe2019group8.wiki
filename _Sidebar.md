@@ -12,6 +12,7 @@
 
 ## CMPE451
 * [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-1-Meeting)
+* [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-2-Meeting)
 
 # Project
 * [Requirements](https://github.com/bounswe/bounswe2019group8/wiki/Requirements)
