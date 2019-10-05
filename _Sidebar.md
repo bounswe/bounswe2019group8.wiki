@@ -42,6 +42,7 @@
 ## CMPE 451
 
 # Logistics
+* [[Team Standards]]
 * [[Communication Plan]]
 
 # Requirements Elicitation
