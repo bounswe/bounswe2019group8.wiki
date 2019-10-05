@@ -49,6 +49,7 @@ Example Page: http://18.188.149.114/tr-eqs/msft (Comments left about the stock M
 ## CMPE 451
 
 # Logistics
+* [[Team Standards]]
 * [[Communication Plan]]
 
 # Requirements Elicitation
