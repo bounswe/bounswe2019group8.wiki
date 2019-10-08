@@ -1,14 +1,9 @@
 # Group Meetings
-## CMPE352
-* [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-1-Meeting)
-* [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-2-Meeting)
-* [Week 3 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-3-Meeting)
-* [Week 4 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-4-Meeting)
-* [Week 5 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-5-Meeting)
-* [Week 7 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-7-Meeting)
-* [Week 8 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-8-Meeting)
-* [Week 10 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-10-Meeting)
-* [Week 12 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-12-Meeting)
+## CMPE352 Semester 2
+* [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-1-Meeting)
+* [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-2-Meeting)
+* [Week 3 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-3-Meeting)
+
 
 ## CMPE451
 * [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-1-Meeting)
