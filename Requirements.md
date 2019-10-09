@@ -3,15 +3,15 @@
  **User**: A person who is signed into the system.User's activities vary accordingly to its registration status.
 
  **Guest**: A person who is not signed in to the system, allowed to view price of a trading equipment, read user comments
-about trading equipment and see articles written by users.
+about trading equipment and see articles and annotations on them written by users.
 
  **Account**: A property which every user who signed-up to the system owns and which links users to the Trader, allowing them to use the following functionalities of the system : Signing in, giving buy orders, creating and editing their own 
-portfolio, annotating(through comments), setting alerts, receiving notifications, following economic events, investing
+portfolio, annotating, commenting, setting alerts, receiving notifications, following economic events, investing
 on trading equipments, searching users or trading equipments and filtering the search results, viewing articles. Given list of functions may vary due to
 the user's Account type.
 
  **Basic Account, Basic User**: A registered user of Trader system, which can use fundamental functions of the application, namely: learning their profit/loss state according to their investments done manually, commenting on articles
-and trading equipments, filtering and following economic events, viewing articles. Alias, basic users can benefit from
+and trading equipments, annotating articles, filtering and following economic events, viewing articles. Alias, basic users can benefit from
 all the functionalities that Trader users have, except investing directly on trading equipment through our service.
 
  **Trading Account, Trading User** : Users registered to the system, who are able to invest in any trading equipment and
@@ -34,11 +34,13 @@ trading equipment to the users based on their histories.
 
  **Alert**: A user feature that enables them to be notified about trading equipments which are indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies; when these equipments' selling or buying price reaches above or below some predefined threshold.
 
- **Notification**: A system feature that gives information to users in accordance with their alerts and gives information about users they follow, if they write an article or make a comment.
+ **Notification**: A system feature that gives information to users in accordance with their alerts and gives information about users they follow, if they write an article, make a comment or annotate an article.
 
  **Economic Events**: A user feature in the "Events" section which has different significance levels (e.g., one star, two stars, three stars) and filterable by users considering their significance level and country base. 
 
- **Annotation**: A note added by way of comment or explanation. Users can comment on trading equipment and user articles. Although trading users and basic users can both make and read the comments, guest users can only read them.
+ **Annotation**: A note that is added to a certain part of an article. Users can annotate only on articles. Although trading users and basic users can make and read annotations, guest users can only read them.
+
+**Comment**: A written remark of idea or expression. Users can comment on trading equipment and user articles. Although trading users and basic users can both make and read the comments, guest users can only read them.
 
  **Sign-up**: Process which should register the customers into the Trader system. Users are expected to provide
 information depending on their preference of user type. In order to sign-up, basic users should provide their name, surname, e-mail address and location whereas trader users should provide their name, surname, e-mail address, location, id number and IBAN.
@@ -51,7 +53,7 @@ information depending on their preference of user type. In order to sign-up, bas
 #### 1.1.1. Guests
 - **1.1.1.1.** The system shall allow the guests to view the price of any trading equipment.
 - **1.1.1.2.** The system shall allow the guests to read user comments about trading equipment.
-- **1.1.1.3.** The system shall allow the guests to view articles.
+- **1.1.1.3.** The system shall allow the guests to view articles and annotations in articles.
 #### 1.1.2. User Authentication and Account Management
 ##### 1.1.2.1. Sign Up
 - **1.1.2.1.1.** The system shall allow the user accounts to be either "basic" type or "trader" type.
@@ -75,7 +77,7 @@ information depending on their preference of user type. In order to sign-up, bas
 - **1.1.4.3.** The system shall show trading users their profit/loss amount, in terms of the currency they choose, by the user's trading history on the system.
 
 #### 1.1.5. Comments
-- **1.1.5.1.** The system shall allow users to comment on articles.
+- **1.1.5.1.** The system shall allow users to comment and annotate on articles.
 - **1.1.5.2.** The system shall allow users to comment on trading equipment.
 
 
