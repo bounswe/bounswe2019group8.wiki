@@ -56,6 +56,10 @@ When contributing to this repository, make sure that you follow the processes be
 1. ```feature``` branches stem from ```master```. These branches correspond to a new feature issue (e.g. branch ```feature-f123``` is created for a frontend feature issue with id 123). These branches must be deleted after merging.
 1. ```hotfix``` branches stem from ```stable```. These branches correspond to a bug issue (e.g. branch ```hotfix-m142``` is created for a mobile bug issue with id 142). These branches must be deleted after merging.
 
+<p align="center">
+<img src="https://github.com/bounswe/bounswe2019group8/blob/master/images/git-workflow.png" width=600>
+</p>
+
 ## Pull Requests
 
 1. Important to note that a change mustn't be committed directly to the ```master``` branch. You must use pull requests to do that.
