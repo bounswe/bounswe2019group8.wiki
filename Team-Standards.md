@@ -1,8 +1,6 @@
-# Team Standards
-
 When contributing to this repository, make sure that you follow the processes below.
 
-## Issues
+# Issues
 
 1. Issue title starts with a capital letter and ends without punctuation.
 1. Title must be brief, clear and relevant to its internals.
@@ -17,7 +15,7 @@ When contributing to this repository, make sure that you follow the processes be
 ✗ ~~**Adding Login Endpoint For The Backend**~~
 ✓ **Add login endpoint for the backend**
 
-## Commits
+# Commits
 
 1. Make sure you don't change a lot of things in one commmit. It is hard for your team members to review them.
 1. If the commit is about adding a button to frontend, do not change a lot of files in order to correct indentations or whitespaces. Writing clean code is also important but you should do it in another commit, not in a commit for adding button.
@@ -42,7 +40,7 @@ When contributing to this repository, make sure that you follow the processes be
 ✗ ~~button in the login page is centered. equipment details are added to the portfolio page~~
 ✓ Button in the login page is centered. Equipment details are added to the portfolio page.
 
-## Branches
+# Branches
 
 | Branch Name 	| What for 	| Description 	| Example 	|
 |-------------------------	|-----------	|---------------------------------------------------------------------	|------------	|
@@ -60,7 +58,7 @@ When contributing to this repository, make sure that you follow the processes be
 <img src="https://github.com/bounswe/bounswe2019group8/blob/master/images/git-workflow.png" width=600>
 </p>
 
-## Pull Requests
+# Pull Requests
 
 1. Important to note that a change mustn't be committed directly to the ```master``` branch. You must use pull requests to do that.
 1. If your branch is ready to be merged to the ```master```, then create a pull request.
