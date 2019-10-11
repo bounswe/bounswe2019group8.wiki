@@ -60,12 +60,16 @@ When contributing to this repository, make sure that you follow the processes be
 
 # Pull Requests
 
-1. Important to note that a change mustn't be committed directly to the ```master``` branch. You must use pull requests to do that.
-1. If your branch is ready to be merged to the ```master```, then create a pull request.
+1. PR title convention is same with the issue title convention.
+1. It is OK to make PR title equal to the corresponding issue's title.
 1. Every team member working in the same sub-team (e.g. everyone in the backend) must review the pull request and approve it in order for the PR to be merged.
-1. If a member give a feedback to change something in the code, the changes must be made and make that person approve the new changes. If everyone approves, then the PR can be merged.
+1. If a member gives a feedback to change something in the code, the changes must be made and make that person approve the new changes. If everyone approves, then the PR can be merged.
 1. Your PR structure must follow the guidelines provided in the pull request template.
 
+**Example PR titles:**
 
+✗ ~~**changing logo in mobile app.**~~
+✓ **Change logo in mobile app**
 
-
+✗ ~~**deploying the backend application**~~
+✓ **Deploy the backend application**
