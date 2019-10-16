@@ -1,6 +1,6 @@
 # Glossary
 
- **User**: A person who is signed into the system.User's activities vary accordingly to its registration status.
+ **User**: A person who is signed into the system. User's activities vary accordingly to its registration status.
 
  **Guest**: A person who is not signed in to the system, allowed to view price of a trading equipment, read user comments
 about trading equipment and see articles and annotations on them written by users.
@@ -8,14 +8,14 @@ about trading equipment and see articles and annotations on them written by user
  **Account**: A property which every user who signed-up to the system owns and which links users to the Trader, allowing them to use the following functionalities of the system : Signing in, giving buy orders, creating and editing their own 
 portfolio, annotating, commenting, setting alerts, receiving notifications, following economic events, investing
 on trading equipments, searching users or trading equipments and filtering the search results, viewing articles. Given list of functions may vary due to
-the user's Account type.
+the user's Account type. Account type (basic or trader) can be changed at any time.
 
  **Basic Account, Basic User**: A registered user of Trader system, which can use fundamental functions of the application, namely: learning their profit/loss state according to their investments done manually, commenting on articles
 and trading equipments, annotating articles, filtering and following economic events, viewing articles. Alias, basic users can benefit from
-all the functionalities that Trader users have, except investing directly on trading equipment through our service.
+all the functionalities that Trader users have, except investing directly on trading equipment through our service. Basic user can upgrade to Trader user.
 
  **Trading Account, Trading User** : Users registered to the system, who are able to invest in any trading equipment and
-have all the rights given to the basic users, additionally.
+have all the rights given to the basic users, additionally. Trader user can downgrade to Basic user.
 
  **Google Maps**: A service used to retrieve location information. In order to register, users should specify their location
 on Google Maps API provided to the application.
@@ -62,6 +62,7 @@ information depending on their preference of user type. In order to sign-up, bas
 - **1.1.2.1.4.** The system, when it requires the user to provide their location, shall require the user to provide it using Google Maps.
 - **1.1.2.1.5.** The system should allow the user to use their Google account to provide the necessary sign up information which are available in their Google account and require the rest of the necessary information to be input using text.
 - **1.1.2.1.6.** The system shall obtain the necessary sign up information using text inputs, unless otherwise specified.
+- **1.1.2.1.7.** The system shall allow users to change their account type when necessary information is provided. Trader user can downgrade to Basic user and Basic user can upgrade to Trader user.
 ##### 1.1.2.2. Sign In
 - **1.1.2.2.1.** The system shall allow users to sign in only using their Google accounts or by providing the necessary sign in information, user name and password.
 
@@ -124,6 +125,7 @@ choose by both manually entering their investments and using the investments the
 
 - **1.2.8.1.** System shall allow users to set alerts for certain levels of trading equipment.
 - **1.2.8.2.** System shall notify users in accordance with their alerts.
+
 #### 1.2.9. Account
 
 - **1.2.9.1.** System shall be provided necessary information for signing up. (Basic users are expected to provide their name, surname, e-mail address, and location.)
