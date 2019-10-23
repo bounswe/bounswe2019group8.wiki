@@ -34,6 +34,7 @@
 # Logistics
 * [[Team Standards]]
 * [[Communication Plan]]
+* [[Mobile Standards]]
 
 # Requirements Elicitation
 * [Requirements Document (Draft)](https://github.com/bounswe/bounswe2019group8/wiki/Requirements)
