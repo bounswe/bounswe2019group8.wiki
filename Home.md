@@ -1,3 +1,6 @@
+# Backend API Documentation
+[Mercatus API Documentation](https://documenter.getpostman.com/view/8736871/SVzuZgBL)
+
 # Group Meetings
 ## CMPE352
 * [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-1-Meeting)
