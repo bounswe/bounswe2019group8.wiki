@@ -1,3 +1,6 @@
+# Milestone Report 1
+[Milestone Report 1](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%201%20Report.pdf)
+
 # Backend API Documentation
 [Mercatus API Documentation](https://documenter.getpostman.com/view/8736871/SVzuZgBL)
 
