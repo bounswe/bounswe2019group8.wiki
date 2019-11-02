@@ -5,7 +5,7 @@ When contributing to this repository, make sure that you follow the processes be
 1. Issue title starts with a capital letter and ends without punctuation.
 1. Title must be brief, clear and relevant to its internals.
 1. Use simple present tense if there is a verb.
-1. Your issue bodymust follow the structure provided in the issue template.
+1. Your issue body must follow the structure provided in the issue template.
 
 **Examples issue titles:**
 
