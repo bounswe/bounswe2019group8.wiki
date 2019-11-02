@@ -1,7 +1,7 @@
 # 1. Details
 - Location: CMPE Lounge
 - Date: 2.11.2019
-- Time: 15.20
+- Time: 16.30
 
 # 2. Attendees
 - Sercan Ersoy
