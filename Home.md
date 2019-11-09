@@ -24,6 +24,7 @@
   * [Week 4 Extra Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-4-Extra-Meeting)
 * [Week 5 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-5)
 * [Week 6 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-6--Meeting)
+* [Week 7 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-7--Meeting)
 
 # Project
 * [Requirements](https://github.com/bounswe/bounswe2019group8/wiki/Requirements)
