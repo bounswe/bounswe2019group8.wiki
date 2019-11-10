@@ -14,3 +14,4 @@
 - **3.2.** We discusse current situation of mobile, frontend and backend.
 - **3.3.** We decide for this week to implement create article and get list of articles to show, add comments on articles and show comments on articles, get events and follow fucntionalities.
 - **3.4.** We decide for next week to implement following functionalities: get trading equipment list, show selling and buying price and make a graph from values, buy and sell an equipment.
+- **3.5.** We buy a domain and run it. Frontend now is deployed under [http://mercatus.xyz](http://mercatus.xyz)
