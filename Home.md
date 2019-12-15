@@ -5,7 +5,7 @@
 
 # Backend API Documentation
 
-[Mercatus API Documentation v2](https://documenter.getpostman.com/view/9777643/SWE9XbLG?version=latest)
+[Mercatus API Documentation](https://documenter.getpostman.com/view/2365580/SWEB1amT?version=latest)
 
 # Group Meetings
 ## CMPE352
