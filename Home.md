@@ -62,7 +62,6 @@
 * [Mobile Standards and Rules](https://github.com/bounswe/bounswe2019group8/wiki/Mobile-Standards-and-Rules)
 
 # Requirements Elicitation
-* [Requirements Document (Draft)](https://github.com/bounswe/bounswe2019group8/wiki/Requirements)
 * [[Questions on Project Description]]
 
 # Research
