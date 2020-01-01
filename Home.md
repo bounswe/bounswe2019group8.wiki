@@ -1,4 +1,4 @@
-# Cmpe451 Milestone Report 1
+# Cmpe451 Milestone Reports
 [Cmpe451 Milestone Report 1](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%201%20Report.pdf)
 
 [Cmpe451 Milestone Report 2](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%202%20Report.pdf)
