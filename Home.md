@@ -6,7 +6,7 @@
 # Backend API Documentation
 
 [Mercatus API Documentation](https://documenter.getpostman.com/view/2365580/SWEB1amT?version=latest)
-
+[Static HTML Version](https://raw.githubusercontent.com/bounswe/bounswe2019group8/master/mercatus_api_doc.html)
 # Logistics
 * [[Team Standards]]
 * [[Communication Plan]]
