@@ -7,6 +7,11 @@
 
 [Mercatus API Documentation](https://documenter.getpostman.com/view/2365580/SWEB1amT?version=latest)
 
+# Logistics
+* [[Team Standards]]
+* [[Communication Plan]]
+* [Mobile Standards and Rules](https://github.com/bounswe/bounswe2019group8/wiki/Mobile-Standards-and-Rules)
+
 # Group Meetings
 ## CMPE451
 * [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-1-Meeting)
@@ -55,11 +60,6 @@
 * [PS #8](https://github.com/bounswe/bounswe2019group8/wiki/PS-%238)
 
 ## CMPE 451
-
-# Logistics
-* [[Team Standards]]
-* [[Communication Plan]]
-* [Mobile Standards and Rules](https://github.com/bounswe/bounswe2019group8/wiki/Mobile-Standards-and-Rules)
 
 # Requirements Elicitation
 * [[Questions on Project Description]]
