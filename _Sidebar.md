@@ -16,7 +16,7 @@
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group8/wiki/Sequence-Diagrams)
-* [Project Plan](https://github.com/bounswe/bounswe2019group8/wiki/Project-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Final%20Project%20Plan.pdf)
 
 # Customer Meetings
 ## CMPE352
