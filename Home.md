@@ -1,13 +1,23 @@
-# Milestone Report 1
-[Milestone Report 1](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%201%20Report.pdf)
+# Cmpe451 Milestone Report 1
+[Cmpe451 Milestone Report 1](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%201%20Report.pdf)
 
-[Milestone Report 2](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%202%20Report.pdf)
+[Cmpe451 Milestone Report 2](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%202%20Report.pdf)
 
 # Backend API Documentation
 
 [Mercatus API Documentation](https://documenter.getpostman.com/view/2365580/SWEB1amT?version=latest)
 
 # Group Meetings
+## CMPE451
+* [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-1-Meeting)
+* [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-2-Meeting)
+* [Week 3 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-3-Meeting)
+* [Week 4 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-4-Meeting)
+  * [Week 4 Extra Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-4-Extra-Meeting)
+* [Week 5 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-5)
+* [Week 6 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-6--Meeting)
+* [Week 7 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-7--Meeting)
+
 ## CMPE352
 * [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-1-Meeting)
 * [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-2-Meeting)
@@ -18,16 +28,6 @@
 * [Week 8 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-8-Meeting)
 * [Week 10 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-10-Meeting)
 * [Week 12 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Week-12-Meeting)
-
-## CMPE451
-* [Week 1 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-1-Meeting)
-* [Week 2 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-2-Meeting)
-* [Week 3 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-3-Meeting)
-* [Week 4 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-4-Meeting)
-  * [Week 4 Extra Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-4-Extra-Meeting)
-* [Week 5 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-5)
-* [Week 6 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-6--Meeting)
-* [Week 7 Meeting](https://github.com/bounswe/bounswe2019group8/wiki/Semester-2-Week-7--Meeting)
 
 # Project
 * [Requirements](https://github.com/bounswe/bounswe2019group8/wiki/Requirements)
