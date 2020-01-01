@@ -4,7 +4,7 @@
 [Cmpe451 Milestone Report 2](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%202%20Report.pdf)
 
 # Project Plan
-* [Project Plan](https://github.com/bounswe/bounswe2019group8/wiki/Project-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Final%20Project%20Plan.pdf)
 
 # Backend API Documentation
 
@@ -48,7 +48,6 @@ You can preview the static HTML version online [here](http://htmlpreview.github.
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group8/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group8/wiki/Sequence-Diagrams)
-* [Project Plan](https://github.com/bounswe/bounswe2019group8/wiki/Project-Plan)
 
 # Customer Meetings
 ## CMPE352
