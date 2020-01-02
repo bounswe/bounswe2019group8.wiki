@@ -8,6 +8,10 @@
 # Project Plan
 * [Project Plan](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Final%20Project%20Plan.pdf)
 
+# Manuals
+[[Sytem Manual]]
+[[User Manual]]
+
 # Backend API Documentation
 
 [Mercatus API Documentation](https://documenter.getpostman.com/view/2365580/SWEB1amT?version=latest)
