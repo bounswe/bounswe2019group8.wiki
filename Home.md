@@ -9,8 +9,8 @@
 * [Project Plan](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Final%20Project%20Plan.pdf)
 
 # Manuals
-[[Sytem Manual]]
-[[User Manual]]
+[Sytem Manual](https://github.com/bounswe/bounswe2019group8/wiki/System-Manual)
+[User Manual](https://github.com/bounswe/bounswe2019group8/wiki/User-Manual)
 
 # Backend API Documentation
 
