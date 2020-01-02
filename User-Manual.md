@@ -1,1 +1,1 @@
-User manual contains rich elements that does not look as good on the GitHub wiki. Please see the manual [here](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Final%20Milestone%20Report.pdf): 
+User manual contains rich elements that does not look as good on the GitHub wiki. Please see the manual [here](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Final%20Milestone%20Report.pdf)
