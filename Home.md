@@ -1,7 +1,9 @@
 # Cmpe451 Milestone Reports
-[Cmpe451 Milestone Report 1](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%201%20Report.pdf)
+[Cmpe451 Final Milestone Report](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Final%20Milestone%20Report.pdf)
 
-[Cmpe451 Milestone Report 2](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%202%20Report.pdf)
+[Cmpe451 Milestone 2 Report](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%202%20Report.pdf)
+
+[Cmpe451 Milestone 1 Report](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Milestone%201%20Report.pdf)
 
 # Project Plan
 * [Project Plan](https://github.com/bounswe/bounswe2019group8/blob/master/deliverables/Final%20Project%20Plan.pdf)
